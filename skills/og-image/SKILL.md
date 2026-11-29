@@ -12,8 +12,9 @@ then make it. Free unless you break references down (`media.breakdown`, $0.10 ea
 
 Read the brand before asking: in their project, the colours (CSS variables, the Tailwind or theme
 config), fonts, logo files, the page's title and description, and any OG image it already has
-(`opengraph-image.*`, an `og:image` tag); without a project, `seo.page.audit` on the page gives
-its title, description and current `openGraph` tags, and `web.page.screenshot` shows its look.
+(`opengraph-image.*`, an `og:image` tag); without a project, `web.brand.read` on the site gives its logo, accent and
+brand colours, fonts, button shape and headline, `seo.page.audit` its current `openGraph` tags, and
+`web.page.screenshot` shows its look.
 The best images come from the brand's font files, its logo as SVG and a real screenshot of the
 product. You need which page the image is for; ask only for what you can't find.
 

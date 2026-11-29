@@ -23,7 +23,7 @@ it through the Anaella MCP server's tools.
    `output`. Async ones (images, videos, transcripts) return a queued job: pass `wait: true` or poll
    with **job**.
 
-Ids you'll use often: `web.search`, `web.page.read`, `gsc.queries.list`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
+Ids you'll use often: `web.search`, `web.page.read`, `web.brand.read`, `gsc.queries.list`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
 `analytics.report`, `seo.keywords.ideas`, `seo.serp.get`, `seo.domain.overview`, `seo.backlinks.summary`,
 `seo.ai.mentions`, `seo.site.audit`, `seo.ai.readiness`, `seo.content.brief`, `seo.page.speed`, `gsc.rankings.list`, `gsc.content.audit`, `ads.meta.insights.get`, `ads.google.query`, `ads.pulse.get`, `ads.budget.review`, `ads.google.wasted_spend`, `ads.competitors.list`, `ads.google.organic_overlap`, `ads.audit.run`, `ads.account.status`, `ads.changes.list`, `ads.conversions.list`, `ads.google.creative.review`, `ads.test.evaluate`, `ads.landing.audit`, `ads.math.calculate`, `reviews.list`,
 `reviews.reply`, `business.post.create`, `calendar.availability.get`, `calendar.event.create`, `email.messages.list`,

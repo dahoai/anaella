@@ -81,6 +81,11 @@ resource whose `id` goes straight into `social.post.create`.
   under a video, quiet and looped ($0.02); `media.music.list` lists the tracks (free).
   `media.music.generate` composes new music from a description: a 30 s clip ($0.06) or a
   3-minute song ($0.12), instrumental unless they want vocals (`lyrics`).
+- **Voice and music apart**: `media.audio.stems` splits a song or a video's sound into
+  `vocals` and `music` (or `stems: "four"`: vocals, drums, bass, other), each saved to the
+  library ($0.10, up to 10 minutes). Use it to keep a video's music and replace the voice,
+  clean a voice before `media.voice.create` or transcription, drop the music to dub, or make
+  an instrumental. A little music can stay in the voice; say so if it matters.
 - **Dead air**: `media.silence.remove` cuts the pauses out of a voice-over, podcast or
   talking-head video ($0.02; `listOnly: true` only lists them).
 - **The user's own voice**: `media.voice.create` saves a 5-30 s recording as a voice, only with

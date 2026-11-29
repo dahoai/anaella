@@ -1,6 +1,6 @@
 ---
 name: social-publish
-description: Write and schedule social media posts on the user's connected channels (X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Bluesky, Telegram, Pinterest, Reddit) through Anaella. Use when the user wants to post, schedule, or plan social content, or adapt one message for several networks.
+description: Write and schedule social media posts on the user's connected channels (X, LinkedIn, Instagram, Facebook, TikTok, YouTube, Bluesky, Telegram, Pinterest, Reddit, and Google Business Profile updates) through Anaella. Use when the user wants to post, schedule, or plan social content, or adapt one message for several networks.
 ---
 
 # Social publishing with Anaella
@@ -13,7 +13,11 @@ Read the `anaella` skill first. Posts are **public**.
 2. **Draft** per network: respect each network's length and style (X short, LinkedIn
    longer and professional, Instagram needs media, Reddit needs a subreddit and a title and its
    own care: use the `reddit` skill; YouTube takes only a video, the text becomes its
-   description, and `settings.<id>.youtube` sets title, privacy, tags and `thumbnailUrl`). Keep the user's facts; don't invent
+   description, and `settings.<id>.youtube` sets title, privacy, tags and `thumbnailUrl`; a Google
+   Business Profile takes up to 1500 characters and at most one JPG or PNG photo, no phone number
+   in the text, and `settings.<id>.googleBusiness` adds a `button` (BOOK, ORDER, SHOP, LEARN_MORE,
+   SIGN_UP with a `url`, or CALL), an `event` (`title`, `start`, `end` in the business's local
+   time) or an `offer` (an `event` plus `couponCode`, `redeemUrl`, `terms`; no button)). Keep the user's facts; don't invent
    claims, prices or dates. For images, use `media.stock.search` + `media.stock.import`, or
    `media.image.generate` (paid, $0.01 to $0.13 per image) if the user wants a generated one,
    or `media.video.generate` for a short AI clip (paid, per second; see `content-to-video`).

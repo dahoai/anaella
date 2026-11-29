@@ -71,7 +71,7 @@ These tools act in the user's name (`explain` says `readOnly: false` for every w
   `call.create` and `meeting.bot.join` (billed per minute).
 - **Public or seen by others**: `social.post.create` / `.update` / `.delete`,
   `social.comments.reply` / `.delete`, `social.messages.send` (a DM), `reviews.reply`,
-  `business.post.create` / `.delete`, `business.location.update` (hours, phone, website on Google), `bio.update`, `email.message.send`, `sms.message.send`, `document.sign`, `document.signature_request.create` / `.cancel`,
+  `business.post.create` (posts now; to schedule one, `social.post.create` with the Business Profile in `channels` and `when`) / `.delete`, `business.location.update` (hours, phone, website on Google), `bio.update`, `email.message.send`, `sms.message.send`, `document.sign`, `document.signature_request.create` / `.cancel`,
   `calendar.event.create` / `.update` / `.delete` / `.respond` (attendees are notified),
   `slack.message.send` / `.update`, `slack.reaction.create`, `slack.file.upload`,
   `drive.file.share`, `drive.comment.create` (collaborators see it), `ads.meta.events.send` (conversion events to Meta).

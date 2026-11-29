@@ -39,8 +39,8 @@ connected as an MCP server. YouTube links can't be downloaded: ask for the file 
 
 Run `media.breakdown` on the two or three closest, with `for` set to the user's video. Each
 returns timed `beats` (what is on screen, the on-screen words, the stills each rests on), `hook`,
-`type`, `colour`, `endCard`, moves to `borrow` and `uncertainty`. Its times are only as exact as
-`stillEverySeconds`: never claim to have watched a video, and don't describe a stretch its
+`type`, `colour`, `endCard`, moves to `borrow` and `uncertainty`. Cut times are exact (its `shots`
+and `cuts`); times inside a shot are only as exact as its stills: never claim to have watched a video, and don't describe a stretch its
 `uncertainty` names. When nothing close exists for part of the plan (say, a founder talking to
 camera), say so rather than borrowing from a weak match.
 

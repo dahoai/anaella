@@ -48,7 +48,8 @@ wholesale. Run `media.breakdown` on each you keep (with `for` set to the idea): 
 Find up to three videos whose moves are worth copying, even on a different subject: the main
 move, the turn, and the exit or camera. `media.breakdown` on a TikTok, Instagram, X or Facebook
 video link or a video file gives timed `beats`, each with the stills it rests on: take an exact
-time range from them. Its beat times are only as exact as `stillEverySeconds`; never claim to
+time range from them. Cut times come from the real `shots` (`cuts`); what happens inside a shot
+is only as exact as its stills. Never claim to
 have watched a video, cite a time no still shows, or describe a stretch nothing showed you
 (`uncertainty` lists them). YouTube links can't be downloaded: ask for the file.
 

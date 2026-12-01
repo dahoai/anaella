@@ -29,7 +29,7 @@ and Antigravity; only the MCP server differs, running locally with your API key.
    hermes plugins enable anaella
    ```
 
-The MCP server runs locally with `npx -y @anaella/mcp@0.17.1`, so Node.js 20 or later and npm are
+The MCP server runs locally with `npx -y @anaella/mcp@0.17.2`, so Node.js 20 or later and npm are
 needed. The key works in chat, cron jobs and the messaging gateway alike: there is no browser
 sign-in.
 
@@ -60,6 +60,7 @@ capabilities), plus `get_job`, `list_accounts`, `connect_account` and
 | `marketing` | Runs the whole loop: brief, competitor research, campaign plan, content, publishing after approval, performance report and lessons |
 | `social-publish` | Drafts per-network posts and schedules them after approval |
 | `reddit` | Finds conversations on Reddit, picks subreddits by their rules and flairs, posts text, links, images, galleries or videos after approval, and answers comments |
+| `upwork` | Searches Upwork jobs, reads the client's history, checks for an existing application, writes an evidence-based proposal and hands you the apply link with answers ready to paste (Upwork refuses API submissions), tracks proposals, offers and contracts, and answers client messages |
 | `payments-followup` | Unpaid Stripe or PayPal invoices, reminders, payment requests and refunds, each confirmed first |
 | `bookkeeping` | The business's books: statements, receipts, Stripe/PayPal sales and ad spend in one ledger, categorized, with profit and loss |
 | `slack-digest` | Summarizes channels and open questions, posts approved updates or thread replies |

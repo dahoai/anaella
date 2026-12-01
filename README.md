@@ -113,6 +113,7 @@ Create API keys in the Anaella app under **Settings > API keys**. Or tell any ag
 | `marketing` | Runs the whole loop: brief, competitor research, campaign plan, content, publishing after approval, performance report and lessons |
 | `social-publish` | Drafts per-network posts and schedules them after approval |
 | `reddit` | Finds conversations on Reddit, picks subreddits by their rules and flairs, posts text, links, images, galleries or videos after approval, and answers comments |
+| `upwork` | Searches Upwork jobs, reads the client's history, checks for an existing application, writes an evidence-based proposal and hands you the apply link with answers ready to paste (Upwork refuses API submissions), tracks proposals, offers and contracts, and answers client messages |
 | `payments-followup` | Unpaid Stripe or PayPal invoices, reminders, payment requests and refunds, each confirmed first |
 | `bookkeeping` | The business's books: statements, receipts, Stripe/PayPal sales and ad spend in one ledger, categorized, with profit and loss |
 | `slack-digest` | Summarizes channels and open questions, posts approved updates or thread replies |

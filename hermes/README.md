@@ -69,6 +69,7 @@ capabilities), plus `get_job`, `list_accounts`, `connect_account` and
 | `form-filler` | Fills PDF forms from your documents and answers, ready for you to sign: asks only for what is missing, then reports anything left empty or unverified |
 | `e-signature` | Gets a PDF signed: people sign in order on private links you send, can decline, and every step goes in an audit record |
 | `phone-calls` | Texts from your number, AI calls that book or ask and report back, an AI that answers and takes messages |
+| `phone-control` | Uses your own iPhone or Android phone through Anaella Link: reads the screen and notifications, taps, types and opens apps, asking before anything that sends, buys or changes settings |
 | `meeting-bot` | Sends Anaella's bot into a Google Meet, Zoom or Teams call, then summarizes the transcript by speaker; in Meet it can talk for your agent |
 | `site-editing` | Edits a connected WordPress or Inkwire site: writes and publishes posts, changes existing pages with a before and after (`dryRun`), fixes SEO fields and image alt text, manages media, tags and comments, and acts on what Search Console flags |
 | `n8n-ops` | Finds failed n8n runs, explains why, retries them; runs and edits workflows and data tables |

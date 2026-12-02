@@ -73,7 +73,8 @@ gives opposing views.
 - **Posts:** one subject per post, written again for each network, never pasted across. The first
   line earns the rest: a specific moment, number, or claim the reader wants to argue with. Score
   each draft from 1 to 10 on hook, clarity, proof and call to action, and rewrite anything under 7.
-- **Visuals:** `media.stock.search` + `media.stock.import`, or `media.image.generate` (paid).
+- **Visuals:** `media.stock.search` + `media.stock.import` (every library at once; `source: archive-org`
+  for historical or public-domain footage, `nasa` for space), or `media.image.generate` (paid).
   Slides or a branded image: `web.page.screenshot` with `html`.
 - **Video:** `motion-video` for a launch, promo or ad made from the brand's logo, product and
   screens; `content-to-video` for a narrated or captioned one, or `media.video.create` for a quick one.

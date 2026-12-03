@@ -1,6 +1,6 @@
 ---
 name: anaella
-description: How to use Anaella's tools (find, explain, do) and connected accounts safely. Use whenever a task needs Anaella — web search or page reading, company and prospect research, stock media or images, posters and launch creative directed from real references, Search Console, Google Analytics, Meta or Google Ads, a WordPress or Inkwire website (posts, pages, SEO fields, media), Business Profile reviews, Google or Outlook calendars, Sheets, Drive, Docs, Slides or Forms, Slack, Gmail, Outlook or IMAP mail, Stripe or PayPal, the business's books (income, expenses, profit and loss), n8n, any MCP server the user connected (Notion, Linear, …), a phone number (texts and AI calls), the user's own phone through Anaella Link (screen, taps, apps, notifications), a meeting bot for Meet, Zoom and Teams, an advisory council for decisions, short videos, captions, voice-overs, transcripts, documents to markdown, PDF forms and e-signatures, media editing, social posts, comments and DMs, Reddit research (subreddits, threads, accounts), Upwork freelance work (job search, proposals, contracts, client messages), public Facebook posts and groups, TikTok videos, the link-in-bio page, RSS feeds, short links and their clicks, watches and automations — or when an Anaella call fails with channel_required, reconnect_required or rate_limited.
+description: How to use Anaella's tools (find, explain, do) and the user's connected accounts safely. Use whenever a task needs Anaella: web search and page reading, company research, stock media and creative, Search Console, Analytics, Meta or Google Ads, WordPress or Inkwire sites, Business Profile reviews, calendars, Calendly and Cal.com booking pages, Sheets, Drive, Docs, Slack, Gmail, Outlook or IMAP mail, Stripe or PayPal, the business's books, n8n, any connected MCP server, a phone number (texts and AI calls), the user's own phone through Anaella Link, a meeting bot, an advisory council for decisions, short videos, media editing, captions, voice-overs, transcripts, documents, PDF forms and e-signatures, social posts, comments and DMs, Reddit, Upwork, TikTok, the link-in-bio page, RSS, short links, watches and automations. Also when an Anaella call fails with channel_required, reconnect_required or rate_limited.
 ---
 
 # Using Anaella
@@ -26,8 +26,8 @@ it through the Anaella MCP server's tools.
 Ids you'll use often: `web.search`, `web.page.read`, `web.brand.read`, `gsc.queries.list`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
 `analytics.report`, `seo.keywords.ideas`, `seo.serp.get`, `seo.domain.overview`, `seo.backlinks.summary`,
 `seo.ai.mentions`, `seo.site.audit`, `seo.ai.readiness`, `seo.content.brief`, `seo.page.speed`, `gsc.rankings.list`, `gsc.content.audit`, `ads.meta.insights.get`, `ads.google.query`, `ads.pulse.get`, `ads.budget.review`, `ads.google.wasted_spend`, `ads.competitors.list`, `ads.google.organic_overlap`, `ads.audit.run`, `ads.account.status`, `ads.changes.list`, `ads.conversions.list`, `ads.google.creative.review`, `ads.test.evaluate`, `ads.landing.audit`, `ads.math.calculate`, `reviews.list`,
-`reviews.reply`, `business.post.create`, `calendar.availability.get`, `calendar.event.create`, `email.messages.list`,
-`email.message.get`, `email.attachment.read` (text) / `email.attachment.save` (original file), `email.message.send`, `sheets.read`, `sheets.append`, `drive.files.search`,
+`reviews.reply`, `business.post.create`, `calendar.availability.get`, `calendar.event.create`, `booking.bookings.list`, `booking.link.create`, `email.messages.list`,
+`email.message.get`, `email.attachment.read` (text) / `email.attachment.save` (original file), `email.message.send`, `email.draft.send` (send a saved draft), `sheets.read`, `sheets.append`, `drive.files.search`,
 `drive.file.read`, `docs.create`, `docs.structure`, `docs.edit`, `slides.create`, `slides.update`, `forms.create`, `forms.responses.list`, `drive.comments.list`, `gsc.sitemaps.list`, `analytics.realtime.get`, `business.performance.get`, `business.location.get`, `slack.messages.list`, `slack.message.send`, `social.post.create`, `social.posts.list`,
 `social.post.analytics`, `social.analytics.get`, `social.followers.get`, `social.audience.analyze` / `x.followers.analyze` (who follows or comments, sorted into groups), `media.upload`, `social.comments.list`,
 `social.comments.reply`, `social.comments.delete`, `facebook.search`, `reddit.search`, `reddit.post.get`, `reddit.posts.list`,
@@ -58,8 +58,11 @@ OpenDocument, RTF, TXT, CSV, Markdown, JSON; kept private): upload once, then pa
 - Google Drive only shows Anaella the files the user picked on the Drive channel page, plus
   the ones Anaella created. An empty `drive.files.search` usually means the file wasn't picked:
   ask the user to choose it there, not to reconnect.
-- Several accounts of the same kind → the call fails with a 422 listing them as
-  `<accountId> (<name>)`. Ask the user which one; never pick for them. Then pass `accountId`.
+- Several accounts of the same kind → pass `accountId`: the id, or the words the user used for
+  it (an address `pay@daho.ai`, an `@handle`, a site `perbene.ai`, or the account's name). Many
+  accounts? `list_accounts` with `q` searches them and shows each one's `identifier`.
+- Words that match several equally (or only part of a name) → a 422 listing up to 10 as
+  `<accountId> (<name>, <identifier>)` plus the total. Ask the user which one; never pick for them.
 - `reconnect_required` → the user must reconnect (`next.reconnect`). Retrying won't help.
 
 ## Writes are the user's decision
@@ -71,8 +74,9 @@ These tools act in the user's name (`explain` says `readOnly: false` for every w
   `call.create` and `meeting.bot.join` (billed per minute).
 - **Public or seen by others**: `social.post.create` / `.update` / `.delete`,
   `social.comments.reply` / `.delete`, `social.messages.send` (a DM), `reviews.reply`,
-  `business.post.create` (posts now; to schedule one, `social.post.create` with the Business Profile in `channels` and `when`) / `.delete`, `business.location.update` (hours, phone, website on Google), `bio.update`, `email.message.send`, `sms.message.send`, `document.sign`, `document.signature_request.create` / `.cancel`,
+  `business.post.create` (posts now; to schedule one, `social.post.create` with the Business Profile in `channels` and `when`) / `.delete`, `business.location.update` (hours, phone, website on Google), `bio.update`, `email.message.send`, `email.draft.send`, `sms.message.send`, `document.sign`, `document.signature_request.create` / `.cancel`,
   `calendar.event.create` / `.update` / `.delete` / `.respond` (attendees are notified),
+  `booking.create` / `booking.cancel` (Calendly or Cal.com emails the invitee),
   `slack.message.send` / `.update`, `slack.reaction.create`, `slack.file.upload`,
   `drive.file.share`, `drive.comment.create` (collaborators see it), `ads.meta.events.send` (conversion events to Meta).
 - **The user's books** (private, nothing is sent): `finance.entry.create` / `.update` / `.delete`,

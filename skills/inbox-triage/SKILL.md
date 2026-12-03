@@ -7,6 +7,8 @@ description: Triage the user's inbox (Gmail, Outlook / Microsoft 365 or any IMAP
 
 Read the `anaella` skill first. Mail is private: quote only what's needed.
 
+1. **Count first** when the user only asks how much is waiting: `email.folders.list` with
+   `folder: "INBOX"` returns that one folder's `unread` and `total` in one cheap call.
 1. **List.** `email.messages.list` with `query: "is:unread in:inbox"` (or the user's filter, in Gmail
    search syntax: `from:`, `newer_than:7d`, `subject:`), `limit` up to 25; page with
    `pageToken` if the user wants more. Nothing is marked read.
@@ -19,6 +21,7 @@ Read the `anaella` skill first. Mail is private: quote only what's needed.
    what they want, any date or deadline.
 4. **Draft replies** the user asks for, in their tone, short. Save each with `email.message.send` and
    **`draft: true`** (`replyToMessageId` = the message's id, so it lands in the same thread).
-   Tell the user the drafts are in their Drafts folder to review and send.
+   Tell the user the drafts are in their Drafts folder to review and send. When they say to
+   send one, `email.draft.send` with its `draftId` sends it as saved (show it first).
 5. **Send directly** (`draft` omitted) only when the user explicitly asks to send and has seen
    the final text and recipients. `text` and/or `html`, at most 10 recipients, 50 emails per day.

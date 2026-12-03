@@ -54,7 +54,7 @@ capabilities), plus `get_job`, `list_accounts`, `connect_account` and
 | `comment-mining` | Turns the comments on your posts into audience research: questions, objections, complaints, buying signals and their exact words, with content and FAQ ideas |
 | `post-outliers` | Finds your posts that beat or missed your usual results on each network, explains why (topic, hook, format, timing) and suggests what to post next |
 | `audience-analysis` | Sorts who follows or comments on an account (Bluesky, Mastodon, your X, your commenters anywhere) into groups you name, with shares and a lead list |
-| `meeting-scheduler` | Finds free time and books a Google or Outlook event (invites only on request) |
+| `meeting-scheduler` | Finds free time and books a Google or Outlook event (invites only on request), or sends a Calendly or Cal.com booking link, lists who booked, books and cancels |
 | `inbox-triage` | Summarizes unread mail (Gmail, Outlook, IMAP) and saves reply drafts for you to send |
 | `research` | Answers a question from web, news and paper search, full pages, PDFs and YouTube transcripts, with every claim linked to its source and gaps stated |
 | `marketing` | Runs the whole loop: brief, competitor research, campaign plan, content, publishing after approval, performance report and lessons |

@@ -7,7 +7,7 @@ Outlook calendars, Drive, Docs and Sheets, Slack, Search Console, Google Analyti
 Ads, Business Profile reviews, Stripe, PayPal, n8n, WordPress and Ghost sites, a phone number, a meeting bot and 10 social
 networks), plus 42 workflow skills.
 
-This folder is the Hermes build of the [Anaella agent plugin](https://github.com/dahoai/anaella-agent-plugin):
+This folder is the Hermes build of the [Anaella agent plugin](https://github.com/dahoai/anaella):
 an [Agent Plugins v1](https://agent-plugins.org/specification) package (`plugin.json`, `mcp.json`
 and `skills/`), no Python, no hooks. The skills are the same as the plugin's for Claude Code, Codex
 and Antigravity; only the MCP server differs, running locally with your API key.

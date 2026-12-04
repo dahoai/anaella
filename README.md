@@ -13,7 +13,7 @@ This repository is the plugin only: a pointer to the hosted server (`https://api
 and Markdown skills. It follows the [Agent Plugins specification v1.0.0](https://agent-plugins.org/specification):
 `plugin.json`, `mcp.json` and `skills/` are the portable package; `.claude-plugin/` and
 `.agents/` add Claude Code and Codex marketplace support. The Hermes build lives on the
-[`hermes` branch](https://github.com/dahoai/anaella-agent-plugin/tree/hermes/hermes).
+[`hermes` branch](https://github.com/dahoai/anaella/tree/hermes/hermes).
 
 [![Anaella MCP server](https://mcprush.com/badge/anaella-mcp/card.svg)](https://mcprush.com/to/anaella-mcp?ref=badge)
 
@@ -22,7 +22,7 @@ and Markdown skills. It follows the [Agent Plugins specification v1.0.0](https:/
 ### Claude Code
 
 ```
-/plugin marketplace add dahoai/anaella-agent-plugin
+/plugin marketplace add dahoai/anaella
 /plugin install anaella@anaella
 ```
 
@@ -31,7 +31,7 @@ Then run `/mcp`, pick **anaella** and sign in with your Anaella account.
 ### Codex
 
 ```
-codex plugin marketplace add dahoai/anaella-agent-plugin
+codex plugin marketplace add dahoai/anaella
 codex plugin add anaella@anaella
 codex mcp login anaella
 ```
@@ -39,13 +39,13 @@ codex mcp login anaella
 ### Antigravity
 
 ```
-agy plugin install https://github.com/dahoai/anaella-agent-plugin
+agy plugin install https://github.com/dahoai/anaella
 ```
 
 ### Hermes
 
 The Hermes package is the `hermes/` folder of the
-[`hermes` branch](https://github.com/dahoai/anaella-agent-plugin/tree/hermes/hermes): the same skills, with the MCP server run
+[`hermes` branch](https://github.com/dahoai/anaella/tree/hermes/hermes): the same skills, with the MCP server run
 locally from your Anaella API key (`ANAELLA_API_KEY` in your Hermes profile's `.env`, Node.js 20+):
 
 ```
@@ -53,14 +53,14 @@ hermes plugins install anaella
 hermes plugins enable anaella
 ```
 
-Details in [its README](https://github.com/dahoai/anaella-agent-plugin/blob/hermes/hermes/README.md).
+Details in [its README](https://github.com/dahoai/anaella/blob/hermes/hermes/README.md).
 
 ### OpenCode, Cursor, Gemini CLI and other Agent Skills hosts
 
 Install the skills with the [Skills CLI](https://github.com/vercel-labs/skills):
 
 ```
-npx skills add https://github.com/dahoai/anaella-agent-plugin
+npx skills add https://github.com/dahoai/anaella
 ```
 
 Then add the MCP server in the client. OpenCode (`opencode.json`):

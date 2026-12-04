@@ -1,13 +1,13 @@
 {
   "name": "anaella",
-  "version": "0.9.95",
+  "version": "0.9.96",
   "description": "One hosted MCP server of typed tools plus the accounts you connect (email, calendars, Drive, Docs and Sheets, Slack, Search Console, Analytics, Meta and Google Ads, payments, WordPress and Inkwire sites, any MCP server, 10 social networks), with web research, SEO, images and video, documents and e-signatures, a phone number and a meeting bot, plus 42 workflow skills: social publishing, Reddit, comment replies, post and comment analysis, inbox triage, meeting scheduling, SEO and ads reports, research and leads, marketing campaigns, review replies, payment follow-ups, bookkeeping, Slack digests, documents, forms and e-signatures, website editing, phone calls, your own phone through Anaella Link, meeting notes, n8n, any MCP server you connect, videos, running code, an advisory council and automations.",
   "author": {
     "name": "Anaella",
     "url": "https://anaella.com"
   },
   "homepage": "https://anaella.com",
-  "repository": "https://github.com/dahoai/anaella-agent-plugin",
+  "repository": "https://github.com/dahoai/anaella",
   "license": "Apache-2.0",
   "keywords": [
     "anaella link",

@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "anaella",
+  "version": "0.9.95",
+  "description": "One MCP server run locally with your API key: typed tools plus the accounts you connect (email, calendars, Drive, Docs and Sheets, Slack, Search Console, Analytics, Meta and Google Ads, payments, WordPress sites, any MCP server, 10 social networks), with web research, SEO, images and video, documents and e-signatures, a phone number and a meeting bot, plus 42 workflow skills: social publishing, Reddit, Upwork, comment replies, post and comment analysis, audience analysis, competitor audits, inbox triage, meeting scheduling, SEO and ads reports, research and leads, marketing campaigns, launch briefs, copy, references and video direction, posters, link previews and X headers, video remakes, review replies, payment follow-ups, bookkeeping, Slack digests, documents, forms and e-signatures, website editing, phone calls, your own phone through Anaella Link, meeting notes, n8n, videos, running code, an advisory council and automations.",
+  "author": {
+    "name": "Anaella",
+    "url": "https://anaella.com"
+  },
+  "homepage": "https://anaella.com/for-agents",
+  "repository": "https://github.com/dahoai/anaella-agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "anaella",
+    "mcp",
+    "email",
+    "calendar",
+    "google sheets",
+    "slack",
+    "social media",
+    "ads",
+    "seo",
+    "payments",
+    "phone",
+    "meeting bot",
+    "automation"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "anaella": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

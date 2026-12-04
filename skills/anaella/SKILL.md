@@ -57,7 +57,8 @@ OpenDocument, RTF, TXT, CSV, Markdown, JSON; kept private): upload once, then pa
   Never stop at "I don't have that account."
 - Google Drive only shows Anaella the files the user picked on the Drive channel page, plus
   the ones Anaella created. An empty `drive.files.search` usually means the file wasn't picked:
-  ask the user to choose it there, not to reconnect.
+  ask the user to choose it there, not to reconnect. A file the user named that Anaella can't open
+  fails with `next.grantAccess`: give the user that link (one click grants the file), then call again.
 - Several accounts of the same kind → pass `accountId`: the id, or the words the user used for
   it (an address `pay@daho.ai`, an `@handle`, a site `perbene.ai`, or the account's name). Many
   accounts? `list_accounts` with `q` searches them and shows each one's `identifier`.

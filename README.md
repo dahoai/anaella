@@ -57,11 +57,11 @@ Details in [its README](https://github.com/dahoai/anaella/blob/hermes/hermes/REA
 
 ### OpenClaw
 
-The OpenClaw package is on [ClawHub](https://clawhub.ai/dahoai/plugins/anaella): the same skills,
+The OpenClaw package is on [ClawHub](https://clawhub.ai/dahoai/plugins/openclaw-anaella): the same skills,
 with the hosted MCP server signed in by OAuth (OpenClaw 2026.12.1 or later):
 
 ```bash
-openclaw plugins install @dahoai/anaella
+openclaw plugins install @dahoai/openclaw-anaella
 ```
 
 Then select **Sign in** on the plugin's page in OpenClaw (Settings › Plugins › Anaella), or ask

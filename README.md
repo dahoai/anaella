@@ -55,6 +55,18 @@ hermes plugins enable anaella
 
 Details in [its README](https://github.com/dahoai/anaella/blob/hermes/hermes/README.md).
 
+### OpenClaw
+
+The OpenClaw package is on [ClawHub](https://clawhub.ai/dahoai/plugins/anaella): the same skills,
+with the hosted MCP server signed in by OAuth (OpenClaw 2026.12.1 or later):
+
+```bash
+openclaw plugins install @dahoai/anaella
+```
+
+Then select **Sign in** on the plugin's page in OpenClaw (Settings › Plugins › Anaella), or ask
+OpenClaw to connect Anaella in a direct chat.
+
 ### OpenCode, Cursor, Gemini CLI and other Agent Skills hosts
 
 Install the skills with the [Skills CLI](https://github.com/vercel-labs/skills):

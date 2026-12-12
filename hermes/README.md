@@ -76,7 +76,7 @@ capabilities), plus `get_job`, `list_accounts`, `connect_account` and
 | `mcp-servers` | Connects any MCP server (with a token or by signing in) and runs its tools as Anaella tools, asking first for anything the server doesn't mark read-only |
 | `motion-video` | Makes motion-graphics launch and promo videos (15-30 s, original soundtrack) from the user's logo, product photos and screenshots: prepares the assets, writes the film, checks its key frames and renders the MP4 |
 | `content-to-video` | Repurposes an article, video or document into posts, makes narrated short videos (stock, own visuals, stories), talking-head videos from a photo, captions, text overlays, voice-overs, voice clones and transcripts |
-| `poster-design` | Designs posters, feed posts, carousel slides, quote cards, flyers, thumbnails and banners from references broken down by Anaella, with your words, logo, colours and fonts, rendered sharp at the exact size |
+| `poster-design` | Designs posters, feed posts, quote cards, flyers, thumbnails and banners; storyboards multi-slide carousels for approval, then renders ordered PNGs with your brand and words |
 | `launch-brief` | Turns a one-line idea into a creative brief: one look, borrowed moves and numbered beats, each tied to a real reference |
 | `launch-references` | Finds the closest real launch posts for your product, breaks them down and turns them into a direction for yours |
 | `launch-video-direction` | Plans a launch video beat by beat (hook, timings, on-screen text, type, colour, end card) from real launch videos broken down by Anaella; or breaks down any video you link |

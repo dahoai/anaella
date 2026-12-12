@@ -66,4 +66,4 @@ median posts mostly don't. With fewer, label it "worth testing", not "what works
    the user's voice. Offer to draft them with the `social-publish` skill. Never schedule or post
    anything from this skill.
 
-For what the audience asked or complained about in the comments, use the `comment-mining` skill.
+For what the audience asked or complained about in the comments, use the `comments` skill.

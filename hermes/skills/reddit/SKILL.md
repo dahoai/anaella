@@ -71,7 +71,7 @@ comments and crossposts.
 
 `social.comments.list` returns comments left on the account's Reddit posts (and replies to its
 comments), with `answeredByOwner`. Draft answers like a helpful member, show them, and post the
-approved ones with `social.comments.reply`. The `comment-replies` skill has the full loop.
+approved ones with `social.comments.reply`. The `comments` skill has the full loop.
 
 ## What Anaella can't do on Reddit
 

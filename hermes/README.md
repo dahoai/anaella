@@ -5,7 +5,7 @@ one API for agents: typed tools (web research, SEO, images and video, documents 
 plus one MCP server for the accounts you connect (Gmail, Outlook or any IMAP mailbox, Google and
 Outlook calendars, Drive, Docs and Sheets, Slack, Search Console, Google Analytics, Meta and Google
 Ads, Business Profile reviews, Stripe, PayPal, n8n, WordPress and Ghost sites, a phone number, a meeting bot and 10 social
-networks), plus 42 workflow skills.
+networks), plus 38 workflow skills.
 
 This folder is the Hermes build of the [Anaella agent plugin](https://github.com/dahoai/anaella):
 an [Agent Plugins v1](https://agent-plugins.org/specification) package (`plugin.json`, `mcp.json`
@@ -50,8 +50,7 @@ capabilities), plus `get_job`, `list_accounts`, `connect_account` and
 | `seo-content` | Writes a page from a content brief of the live top results (terms, subtopics, questions, length) and publishes it as a draft after approval; or scores an existing page against the top pages and lists the edits |
 | `ads-report` | Google and Meta ads account audit (scored controls and grade); Meta and Google Ads spend, results and cost per result by campaign; anomalies, kill or scale verdicts per campaign and per Meta ad (hook rate, fatigue), wasted search spend and negatives; competitors' Meta ads from the Ad Library; paid search terms that already rank organically; why an account stopped serving, change history, real leads and calls, Google ad fatigue, A/B test winners, landing page audits and PPC maths; applies the agreed fixes (negatives, pauses, budgets, bidding, keywords, ad copy, audiences), builds complete paused Google Search and Performance Max campaigns and paused Meta image, video and lead ads after a yes |
 | `review-replies` | Drafts Google review replies, posts only the ones you approve; profile views, calls and hours |
-| `comment-replies` | Reads comments on your published posts, drafts replies, posts or queues the approved ones, hides spam |
-| `comment-mining` | Turns the comments on your posts into audience research: questions, objections, complaints, buying signals and their exact words, with content and FAQ ideas |
+| `comments` | Reads the comments on your published posts and turns them into both: audience research (questions, objections, buying signals, their exact words, content and FAQ ideas) and replies - drafts you approve, posted or queued, spam hidden |
 | `post-outliers` | Finds your posts that beat or missed your usual results on each network, explains why (topic, hook, format, timing) and suggests what to post next |
 | `audience-analysis` | Sorts who follows or comments on an account (Bluesky, Mastodon, your X, your commenters anywhere) into groups you name, with shares and a lead list |
 | `meeting-scheduler` | Finds free time and books a Google or Outlook event (invites only on request), or sends a Calendly or Cal.com booking link, lists who booked, books and cancels |

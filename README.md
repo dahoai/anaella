@@ -2,7 +2,7 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/dahoai-anaella-agent-plugin-1edqub)](https://m8ven.ai/mcp/dahoai-anaella-agent-plugin-1edqub?s=readme)
 
-[![MCP Badge](https://lobehub.com/badge/mcp/dahoai-anaella-agent-plugin)](https://lobehub.com/mcp/dahoai-anaella-agent-plugin)
+[![MCP Badge](https://lobehub.com/badge/mcp/dahoai-anaella)](https://lobehub.com/mcp/dahoai-anaella)
 
 Connects your coding agent to [Anaella](https://anaella.com), one API for agents: typed tools
 (web research, SEO, images and video, documents and e-signatures) plus one hosted MCP server for

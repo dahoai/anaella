@@ -2,7 +2,7 @@
 
 These skills adapt text from other projects under the MIT License:
 
-- launch-brief, launch-copy, launch-references, launch-video-direction, competitor-audit, og-image, x-header, remake and poster-design adapt the skills of posts.design (https://github.com/posts-design/mcp).
+- the `launch` skill adapts posts.design's launch-brief, launch-copy, launch-references and launch-video-direction skills, and competitor-audit, og-image, x-header, remake and poster-design adapt the other skills of posts.design (https://github.com/posts-design/mcp).
 - launch-brief also carries Stewdio's blank-page skill (https://github.com/StewdioAI/blank-page), which posts.design adapted.
 
 ## posts.design

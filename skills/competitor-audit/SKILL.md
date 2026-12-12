@@ -46,7 +46,7 @@ posts in the report.
 - **What changed over time,** with dates.
 - **What is worth borrowing** for the user, and **what would read as copying** this brand.
 
-Cite every item with its link. Offer next: `launch-references` or `launch-brief` to turn it into
+Cite every item with its link. Offer next: the `launch` skill to turn it into
 the user's own post, `ads-report` to compare with their own ads.
 
 ## Notes

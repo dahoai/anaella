@@ -17,8 +17,6 @@ and Markdown skills. It follows the [Agent Plugins specification v1.0.0](https:/
 `.agents/` add Claude Code and Codex marketplace support. The Hermes build lives on the
 [`hermes` branch](https://github.com/dahoai/anaella/tree/hermes/hermes).
 
-[![Anaella MCP server](https://mcprush.com/badge/anaella-mcp/card.svg)](https://mcprush.com/to/anaella-mcp?ref=badge)
-
 ## Install
 
 ### Claude Code

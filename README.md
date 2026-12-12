@@ -9,7 +9,7 @@ Connects your coding agent to [Anaella](https://anaella.com), one API for agents
 the accounts you connect (Gmail, Outlook or any IMAP mailbox, Google and Outlook calendars,
 Drive, Docs and Sheets, Slack, Search Console, Google Analytics, Meta and Google Ads, Business
 Profile reviews, Stripe, PayPal, n8n, WordPress and Inkwire sites, any MCP server such as Notion or Linear, a phone number, a meeting bot and 10 social networks), plus
-40 workflow skills, listed [below](#whats-included).
+39 workflow skills, listed [below](#whats-included).
 
 This repository is the plugin only: a pointer to the hosted server (`https://api.anaella.com/mcp`)
 and Markdown skills. It follows the [Agent Plugins specification v1.0.0](https://agent-plugins.org/specification):
@@ -117,8 +117,7 @@ Create API keys in the Anaella app under **Settings > API keys**. Or tell any ag
 | `seo-content` | Writes a page from a content brief of the live top results (terms, subtopics, questions, length) and publishes it as a draft after approval; or scores an existing page against the top pages and lists the edits |
 | `ads-report` | Google and Meta ads account audit (scored controls and grade); Meta and Google Ads spend, results and cost per result by campaign; anomalies, kill or scale verdicts per campaign and per Meta ad (hook rate, fatigue), wasted search spend and negatives; competitors' Meta ads from the Ad Library; paid search terms that already rank organically; why an account stopped serving, change history, real leads and calls, Google ad fatigue, A/B test winners, landing page audits and PPC maths; applies the agreed fixes (negatives, pauses, budgets, bidding, keywords, ad copy, audiences), builds complete paused Google Search and Performance Max campaigns and paused Meta image, video and lead ads after a yes |
 | `review-replies` | Drafts Google review replies, posts only the ones you approve; profile views, calls and hours |
-| `comment-replies` | Reads comments on your published posts, drafts replies, posts or queues the approved ones, hides spam |
-| `comment-mining` | Turns the comments on your posts into audience research: questions, objections, complaints, buying signals and their exact words, with content and FAQ ideas |
+| `comments` | Reads the comments on your published posts and turns them into both: audience research (questions, objections, buying signals, their exact words, content and FAQ ideas) and replies - drafts you approve, posted or queued, spam hidden |
 | `post-outliers` | Finds your posts that beat or missed your usual results on each network, explains why (topic, hook, format, timing) and suggests what to post next |
 | `audience-analysis` | Sorts who follows or comments on an account (Bluesky, Mastodon, your X, your commenters anywhere) into groups you name, with shares and a lead list |
 | `meeting-scheduler` | Finds free time and books a Google or Outlook event (invites only on request), or sends a Calendly or Cal.com booking link, lists who booked, books and cancels |

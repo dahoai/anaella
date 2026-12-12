@@ -6,7 +6,7 @@ description: Run a business's marketing through Anaella — a positioning and au
 # Marketing with Anaella
 
 Read the `anaella` skill first. This skill runs the loop; the workflow skills do the detail:
-`social-publish`, `content-to-video`, `motion-video`, `seo-report`, `seo-content`, `ads-report`, `comment-replies`,
+`social-publish`, `content-to-video`, `motion-video`, `seo-report`, `seo-content`, `ads-report`, `comments`,
 `lead-research`, `advisory-council`, `alerts-automations`.
 
 The loop is brief → research → plan → make → approve → publish → measure → learn. Enter where the
@@ -94,7 +94,7 @@ what the user changes. Never treat approval of a plan as approval of the posts.
 ## 6. Publish
 
 Follow `social-publish`: `social.post.create` scheduled for the approved times, and
-`social.post.update` for changes. Answer the comments with `comment-replies`. Ad changes go through
+`social.post.update` for changes. Answer the comments with `comments`. Ad changes go through
 `ads-report`, with a dry run first.
 
 ## 7. Measure

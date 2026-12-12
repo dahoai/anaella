@@ -2,12 +2,14 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/dahoai-anaella-agent-plugin-1edqub)](https://m8ven.ai/mcp/dahoai-anaella-agent-plugin-1edqub?s=readme)
 
+[![MCP Badge](https://lobehub.com/badge/mcp/dahoai-anaella-agent-plugin)](https://lobehub.com/mcp/dahoai-anaella-agent-plugin)
+
 Connects your coding agent to [Anaella](https://anaella.com), one API for agents: typed tools
 (web research, SEO, images and video, documents and e-signatures) plus one hosted MCP server for
 the accounts you connect (Gmail, Outlook or any IMAP mailbox, Google and Outlook calendars,
 Drive, Docs and Sheets, Slack, Search Console, Google Analytics, Meta and Google Ads, Business
 Profile reviews, Stripe, PayPal, n8n, WordPress and Inkwire sites, any MCP server such as Notion or Linear, a phone number, a meeting bot and 10 social networks), plus
-42 workflow skills, listed [below](#whats-included).
+43 workflow skills, listed [below](#whats-included).
 
 This repository is the plugin only: a pointer to the hosted server (`https://api.anaella.com/mcp`)
 and Markdown skills. It follows the [Agent Plugins specification v1.0.0](https://agent-plugins.org/specification):
@@ -143,7 +145,7 @@ Create API keys in the Anaella app under **Settings > API keys**. Or tell any ag
 | `mcp-servers` | Connects any MCP server (with a token or by signing in) and runs its tools as Anaella tools, asking first for anything the server doesn't mark read-only |
 | `motion-video` | Makes motion-graphics launch and promo videos (15-30 s, original soundtrack) from the user's logo, product photos and screenshots: prepares the assets, writes the film, checks its key frames and renders the MP4 |
 | `content-to-video` | Repurposes an article, video or document into posts, makes narrated short videos (stock, own visuals, stories), talking-head videos from a photo, captions, text overlays, voice-overs, voice clones and transcripts |
-| `poster-design` | Designs posters, feed posts, carousel slides, quote cards, flyers, thumbnails and banners from references broken down by Anaella, with your words, logo, colours and fonts, rendered sharp at the exact size |
+| `poster-design` | Designs posters, feed posts, quote cards, flyers, thumbnails and banners; storyboards multi-slide carousels for approval, then renders ordered PNGs with your brand and words |
 | `launch-brief` | Turns a one-line idea into a creative brief: one look, borrowed moves and numbered beats, each tied to a real reference |
 | `launch-references` | Finds the closest real launch posts for your product, breaks them down and turns them into a direction for yours |
 | `launch-video-direction` | Plans a launch video beat by beat (hook, timings, on-screen text, type, colour, end card) from real launch videos broken down by Anaella; or breaks down any video you link |

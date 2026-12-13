@@ -6,7 +6,7 @@ description: Run a business's marketing through Anaella — a positioning and au
 # Marketing with Anaella
 
 Read the `anaella` skill first. This skill runs the loop; the workflow skills do the detail:
-`social-publish`, `content-to-video`, `motion-video`, `seo-report`, `seo-content`, `ads-report`, `comments`,
+`social-publish`, `video-studio`, `motion-video`, `seo-report`, `seo-content`, `ads-report`, `comments`,
 `lead-research`, `advisory-council`, `alerts-automations`.
 
 The loop is brief → research → plan → make → approve → publish → measure → learn. Enter where the
@@ -77,7 +77,7 @@ gives opposing views.
   for historical or public-domain footage, `nasa` for space), or `media.image.generate` (paid).
   Slides or a branded image: `web.page.screenshot` with `html`.
 - **Video:** `motion-video` for a launch, promo or ad made from the brand's logo, product and
-  screens; `content-to-video` for a narrated or captioned one, or `media.video.create` for a quick one.
+  screens; `video-studio` for a narrated or captioned one, or `media.video.create` for a quick one.
 - **Email:** `email.message.send` with `draft: true`, one idea and one link per email. Mail only people
   who agreed to hear from the business.
 - **Links:** `shortlink.create` with `utm_*` params, so `shortlink.stats` shows what each channel brought.

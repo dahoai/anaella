@@ -1,7 +1,7 @@
 {
   "name": "anaella",
-  "version": "0.9.103",
-  "description": "One hosted MCP server of typed tools plus the accounts you connect (email, calendars, Drive, Docs and Sheets, Slack, Search Console, Analytics, Meta and Google Ads, payments, WordPress and Inkwire sites, any MCP server, 10 social networks), with web research, SEO, images and video, documents and e-signatures, a phone number and a meeting bot, plus 39 workflow skills: social publishing, Reddit, comment research and replies, post analysis, inbox triage, meeting scheduling, SEO and ads reports, research and leads, marketing campaigns, review replies, payment follow-ups, bookkeeping, Slack digests, documents, forms and e-signatures, website editing, phone calls, your own phone through Anaella Link, meeting notes, n8n, any MCP server you connect, videos, running code, an advisory council and automations.",
+  "version": "0.9.104",
+  "description": "One hosted MCP server of typed tools plus the accounts you connect (email, calendars, Drive, Docs and Sheets, Slack, Search Console, Analytics, Meta and Google Ads, payments, WordPress and Inkwire sites, any MCP server, 10 social networks), with web research, SEO, images and video, documents and e-signatures, a phone number and a meeting bot, plus 38 workflow skills: social publishing, Reddit, comment research and replies, post analysis, inbox triage, meeting scheduling, SEO and ads reports, research and leads, marketing campaigns, review replies, payment follow-ups, bookkeeping, Slack digests, documents, forms and e-signatures, website editing, phone calls, your own phone through Anaella Link, meeting notes, n8n, any MCP server you connect, Video Studio (reels, job-photo animation and editing), running code, an advisory council and automations.",
   "author": {
     "name": "Anaella",
     "url": "https://anaella.com"
@@ -148,7 +148,11 @@
     "top posts",
     "bookkeeping",
     "profit and loss",
-    "expenses"
+    "expenses",
+    "video studio",
+    "self-install reel",
+    "before after video",
+    "image editing"
   ],
   "mcpServers": {
     "anaella": {

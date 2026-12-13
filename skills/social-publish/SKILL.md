@@ -20,7 +20,7 @@ Read the `anaella` skill first. Posts are **public**.
    time) or an `offer` (an `event` plus `couponCode`, `redeemUrl`, `terms`; no button)). Keep the user's facts; don't invent
    claims, prices or dates. For images, use `media.stock.search` + `media.stock.import`, or
    `media.image.generate` (paid, $0.01 to $0.13 per image) if the user wants a generated one,
-   or `media.video.generate` for a short AI clip (paid, per second; see `content-to-video`).
+   or `media.video.generate` for a short AI clip (paid, per second; see `video-studio`).
    **Alt text.** For every image you post, write alt text: what it shows, in one or two plain
    sentences, no "image of". Pass it with the image (`media.upload` url as `{ url, altText }`, or
    `media.update` on a library image) before `social.post.create`. Facebook, Instagram, LinkedIn,

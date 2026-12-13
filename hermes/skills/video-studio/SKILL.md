@@ -1,9 +1,9 @@
 ---
-name: content-to-video
-description: Turn an article, a video, a podcast or a document into ready posts, short narrated videos, clips, captions, voice-overs (including a cloned voice), music, transcripts and cleaned-up images with Anaella's media tools, then schedule them. Use when the user asks to repurpose content, cut a long video or podcast into shorts / reels / clips, make a reel / TikTok / short from a topic, a script, their own photos or a story, turn a photo into a video, add music or a voice-over to a video, make a soundtrack or jingle, remove silences, clone their voice, add a logo or watermark to a video or a photo, put text or a hook on a video or a photo, add subtitles to a video, transcribe audio or video, get a YouTube transcript, read a PDF, a scan, a screenshot or a Word file, set or remove a photo's GPS location, remove a photo background, convert, trim or merge media, or download a TikTok / Instagram / YouTube video into their library.
+name: video-studio
+description: Make and edit videos with Anaella: reels from job photos, self-install or before-and-after animations, narrated videos from an article or script, shorts from long recordings, talking-head clips, captions, hooks, voice-overs, music and transcripts. Use for Video Studio, content to video, repurposing an article, podcast, document or video into posts, reels, TikToks or Shorts; animating photos; adding text, subtitles, a logo or sound; trimming, merging, converting, removing silences or backgrounds; cloning a consenting voice; separating vocals and music; downloading owned social videos; reading documents; or editing, cleaning up and geotagging images.
 ---
 
-# Content to posts and videos with Anaella
+# Video Studio with Anaella
 
 Read the `anaella` skill first. These tools need no connected account; prices are per call
 and `explain` gives the exact one. Every file they make lands in the media library as a
@@ -50,7 +50,10 @@ resource whose `id` goes straight into `social.post.create`.
 - **A new AI clip** (a scene that doesn't exist yet, or a photo brought to life with real
   motion): `media.video.generate` from a `prompt` (what happens, the camera, the style), with an
   optional start frame (`imageMediaId` / `imageUrl`), `duration` up to 8 s, `aspect` 9:16 or 16:9.
-  About $0.05 to $0.25 a second depending on the model; takes a minute or more. Show the user the
+  An optional end frame (`endImageMediaId` / `endImageUrl`) requires a start frame and a
+  configured model that supports both; inspect the result because matching is not guaranteed.
+  Cost = configured model cost per second × supported duration + 30%, minimum $0.05, maximum
+  $2 per clip. Each clip needs a $2 wallet hold; unused funds are released. Takes a minute or more. Show the user the
   prompt and the price first. Real footage of the user's own business beats a generated one:
   use this for b-roll, a hook shot or an idea with no footage.
 - **A person talking to the camera** (a talking-head, UGC-style or spokesperson video): `media.video.talking`
@@ -112,6 +115,58 @@ resource whose `id` goes straight into `social.post.create`.
   download videos the user owns or has the right to reuse.
 
 The media tools are async: pass `wait: true` to `do`, or poll `get_job`.
+
+## Job photos → a self-install reel
+
+The user's real photos show one job from the same spot. Animate each into the next so the
+parts appear to assemble themselves. This is an AI illustration made from job photos, not
+footage of the work being performed. No promise of views or virality.
+
+1. **Photos and plan.** Import the ordered photos with `media.upload`. Confirm their order,
+   one small change per transition, no people or hands, and a real finished-job photo last.
+   Inspect framing and `media.info`: all images must already share the same crop and 9:16
+   aspect. If they do not, request aligned/cropped photos; `media.convert` changes format,
+   not crop. Do not fabricate missing construction steps from one photo: edits can shift
+   the room. Aim for 20–40 s; choose the number of transitions and supported duration to fit.
+2. **Estimate.** Use `explain` for current tool prices. List clips, frame checks ($0.01 each),
+   merge ($0.01), hook ($0.02) and music bed ($0.02), plus any optional work. If the configured
+   per-second rate is unavailable, quote the $2 maximum per clip, never a guessed model price.
+   Get approval for the plan and total spending ceiling, including retries, before generation.
+3. **One preview first.** `media.video.generate` with photo N as `imageMediaId`, photo N+1 as
+   `endImageMediaId`, `aspect: "9:16"`, `duration: 5`, `audio: false`. Prompt: “Static locked-off
+   camera. The [part] [one action] by itself. No people, no hands. Everything else stays still.
+   Land on the ending photo.” The configured model may round duration. If no end-frame model
+   is configured, stop and report that requirement; do not substitute start-only generation.
+4. **Check, then continue.** Use `media.info` for actual duration; `media.video.frames` with
+   `timestamps` at 0, just before the end and intermediate points, `sheet: true`. Compare the
+   endpoints against their photos; watch the clip for jumps, melting objects, moving camera
+   and dead time. Show that first clip and wait for acceptance before making the remaining
+   clips **one at a time**. Inspect every clip and join. A contact sheet is a spot check, not a
+   frame-by-frame proof. For detailed numeric checks use `code.run` only after checking its
+   available libraries/tools, with the supplied video and photos: mean absolute grayscale
+   difference at 72×128, reject endpoints above 14; inspect consecutive frames for jumps and
+   roughly one-second windows for dead time using the clip's actual frame rate. The metric
+   is a screening aid; visible drift fails even below 14. Retry only within the approved
+   ceiling; otherwise show the issue and ask before spending more.
+5. **Assemble.** `media.video.merge` with ordered clip `mediaIds`, `transition: "none"`.
+   Keep matching endpoints; trim only a visibly duplicated pause with `media.video.trim`,
+   never blindly remove every first/last frame. Add a music bed with `media.video.audio.add`
+   (`music` from `media.music.list`), or approved original music from `media.music.generate`.
+   Do not promise synchronized clicks or screw sounds unless actual audio assets are supplied.
+6. **Hook.** `media.video.text.add`: one `texts` entry with `text: "How to install\nA bathroom fan"`
+   (replace the object), `start: 0`, `end: 3`, `style: "dark_box"`, `x: 0.5`, `y: 0.25`,
+   `animation: "none"`. Bold white text, readable on a phone, clear of platform controls.
+   Check the final duration, dimensions, sound and clean finished-job ending with `media.info`
+   and a playback. Do not claim 1080×1920 if the generated file is smaller.
+7. **Deliver a draft.** Show the finished reel and actual job receipts. A caption can say
+   “Our job photos, animated with AI.” Use facts from the user, not invented installation
+   instructions or results. Publish only after approval of exact video, caption, accounts and
+   time (`social-publish` / `preview_post`). Set YouTube/TikTok `aiGenerated` labels; disclose
+   AI animation in captions on other networks too, without inventing unsupported API fields.
+
+**Independent photo edits:** `media.image.generate` accepts `imageMediaId` or `imageUrl`
+plus the change in `prompt`. This requires an image-edit model. Show the result; do not assume
+it preserves framing, and do not present a generated change as the customer's actual work.
 
 ## A talking-head ad with proof (UGC style)
 

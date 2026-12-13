@@ -146,7 +146,7 @@ with its link.
 ## Next
 
 - A still: `poster-design`, `og-image` or `x-header`.
-- Make the film: `motion-video` renders it from the plan; `content-to-video` for a narrated
+- Make the film: `motion-video` renders it from the plan; `video-studio` for a narrated
   video over footage.
 - Post it: `social-publish` (preview first, publish only after a yes).
 

@@ -11,7 +11,7 @@ agency-made, with their real product, logo and screens in it. You write the film
 `scenes` script that draws each frame on a canvas and a `score` script that makes the music);
 Anaella renders it. No connected account is needed.
 
-Other kinds of video live in `content-to-video`: a narrated video over footage or the user's
+Other kinds of video live in `video-studio`: a narrated video over footage or the user's
 images (`media.video.create`), captions on their own clip (`media.video.captions.add`).
 
 ## Tools

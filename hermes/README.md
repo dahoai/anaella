@@ -74,7 +74,7 @@ capabilities), plus `get_job`, `list_accounts`, `connect_account` and
 | `n8n-ops` | Finds failed n8n runs, explains why, retries them; runs and edits workflows and data tables |
 | `mcp-servers` | Connects any MCP server (with a token or by signing in) and runs its tools as Anaella tools, asking first for anything the server doesn't mark read-only |
 | `motion-video` | Makes motion-graphics launch and promo videos (15-30 s, original soundtrack) from the user's logo, product photos and screenshots: prepares the assets, writes the film, checks its key frames and renders the MP4 |
-| `content-to-video` | Repurposes an article, video or document into posts, makes narrated short videos (stock, own visuals, stories), talking-head videos from a photo, captions, text overlays, voice-overs, voice clones and transcripts |
+| `video-studio` | Video Studio: self-install reels from real job photos, before/after animation and photo edits. Repurposes an article, video or document into posts, makes narrated short videos (stock, own visuals, stories), talking-head videos from a photo, captions, text overlays, voice-overs, voice clones and transcripts |
 | `poster-design` | Designs posters, feed posts, quote cards, flyers, thumbnails and banners; storyboards multi-slide carousels for approval, then renders ordered PNGs with your brand and words |
 | `launch` | Takes a launch from idea to post: a creative brief grounded in real launch posts, a video plan beat by beat (or a breakdown of any video you link), and the caption written from how launches in your field read |
 | `competitor-audit` | How a brand launches and posts: recurring formats, hooks, look and copy from its ads, posts and site, what changed and what to borrow |

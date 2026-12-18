@@ -57,6 +57,9 @@ Read the `anaella` skill first. Posts are **public**.
    `media` replaces the whole list. Published posts can't be edited. A YouTube video already
    up is the exception: `youtube.videos.list` finds it, `youtube.video.update` changes its title,
    description, tags, privacy or thumbnail (confirm first: a public video changes at once).
+   To take a published post down (a mistake, a wrong link): `social.post.unpublish` deletes it on
+   X (every part of a thread), Facebook and Reddit, and it becomes a draft again. Show which accounts
+   it is live on and get a yes first: it can't be undone.
 6. Report the post ids and scheduled times. Analytics are available later with
    `social.post.analytics` (video views, watch time and saves included; `period: "lifetime"`
    for all time); links to the published posts with `social.post.get`; follower growth per

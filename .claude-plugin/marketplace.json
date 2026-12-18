@@ -14,6 +14,7 @@
       "description": "One hosted MCP server of typed tools plus the accounts you connect (email, calendars, Drive, Docs and Sheets, Slack, Search Console, Analytics, Meta and Google Ads, payments, WordPress and Inkwire sites, any MCP server, 10 social networks), with web research, SEO, images and video, documents and e-signatures, a phone number and a meeting bot, plus 38 workflow skills: social publishing, Reddit, comment research and replies, post analysis, inbox triage, meeting scheduling, SEO and ads reports, research and leads, marketing campaigns, review replies, payment follow-ups, bookkeeping, Slack digests, documents, forms and e-signatures, website editing, phone calls, your own phone through Anaella Link, meeting notes, n8n, any MCP server you connect, Video Studio (reels, job-photo animation and editing), running code, an advisory council and automations.",
       "category": "productivity",
       "keywords": [
+        "schedule email",
         "anaella link",
         "control my phone",
         "phone automation",
@@ -158,7 +159,7 @@
         "before after video",
         "image editing"
       ],
-      "version": "0.9.104"
+      "version": "0.9.105"
     }
   ]
 }

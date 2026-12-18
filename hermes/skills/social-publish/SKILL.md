@@ -21,6 +21,10 @@ Read the `anaella` skill first. Posts are **public**.
    claims, prices or dates. For images, use `media.stock.search` + `media.stock.import`, or
    `media.image.generate` (paid, $0.01 to $0.13 per image) if the user wants a generated one,
    or `media.video.generate` for a short AI clip (paid, per second; see `video-studio`).
+   **Length.** Write one text for every account. Where it is over the limit of one post on X (280),
+   Bluesky (300), Threads or Mastodon (500) or Telegram, it goes out there as a thread, cut at
+   paragraphs and sentences, media on the first post; don't shorten it for them. On X each post of
+   the thread is billed, so say how many it makes. Elsewhere (LinkedIn, Instagram…) keep to the limit.
    **Alt text.** For every image you post, write alt text: what it shows, in one or two plain
    sentences, no "image of". Pass it with the image (`media.upload` url as `{ url, altText }`, or
    `media.update` on a library image) before `social.post.create`. Facebook, Instagram, LinkedIn,

@@ -55,7 +55,9 @@ before calling something new.
 ## 3. Read
 
 - **A page:** `web.page.read` returns markdown and runs JavaScript. If it fails with a bot check or
-  a sign-in page, take another source and note the gap. Never present it as read.
+  a sign-in page, take another source and note the gap. Never present it as read. When the user needs
+  that very page and is here, `web.handoff.create` gives a link that opens only for them, signed in to
+  Anaella: say what to do there and to press "I'm done", then read the page with `web.handoff.get`.
 - **A PDF or an Office file:** `document.to_markdown`, using a `pdfUrl` or a link from the page.
 - **A YouTube video:** `youtube.transcript.get` (async).
 - **A whole site:** `web.site.map` lists its pages, then read the ones you need.

@@ -95,6 +95,9 @@ Eight MCP tools: `find`, `explain` and `do` cover the whole Anaella catalog, plu
   every write-capable call (`do`, `connect_account`, `remove_account`), and
   the skills also show the exact content and get your yes first. Some tools cost money from your
   Anaella wallet (each tool states its price; paid calls stop at your daily spending limit).
+- **Your phone and Mac, if you connect them.** With Anaella Link (phone) or Anaella for Mac installed and
+  connected, the agent can read that device's screen, tap or click, type, and open apps and files.
+  Only the person who connected a device can use it, and neither app is part of this plugin.
 - **Local files.** `media.upload` with `files: [{ "path": ... }]` reads a file on this computer that
   the agent names and uploads it to your private Anaella library. The skills allow it only for a
   file you named; the server refuses hidden files and folders (`.env`, `~/.ssh`, `~/.hermes`...)
@@ -104,7 +107,9 @@ Eight MCP tools: `find`, `explain` and `do` cover the whole Anaella catalog, plu
   stores them encrypted to reach that account.
 - **Credentials.** The plugin stores nothing. Hermes passes `ANAELLA_API_KEY` from your profile
   to the local server; delete the key in Anaella to revoke it.
-- **No telemetry**, no background process beyond the MCP server Hermes starts, no files written
+- **Searches.** `find` and `explain` run on Anaella's servers, which keep what was searched for to improve
+  the catalog. The plugin itself collects nothing.
+- **No telemetry** in the plugin, no background process beyond the MCP server Hermes starts, no files written
   outside Hermes's own directories.
 
 ## Support

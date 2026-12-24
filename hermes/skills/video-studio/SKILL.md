@@ -1,6 +1,6 @@
 ---
 name: video-studio
-description: Make and edit videos with Anaella: reels from job photos, self-install or before-and-after animations, narrated videos from an article or script, shorts from long recordings, talking-head clips, captions, hooks, voice-overs, music and transcripts. Use for Video Studio, content to video, repurposing an article, podcast, document or video into posts, reels, TikToks or Shorts; animating photos; adding text, subtitles, a logo or sound; trimming, merging, converting, removing silences or backgrounds; cloning a consenting voice; separating vocals and music; downloading owned social videos; reading documents; or editing, cleaning up and geotagging images.
+description: "Make and edit videos with Anaella: reels from job photos, self-install or before-and-after animations, narrated videos from an article or script, shorts from long recordings, talking-head clips, captions, hooks, voice-overs, music and transcripts. Use for Video Studio, content to video, repurposing an article, podcast, document or video into posts, reels, TikToks or Shorts; animating photos; adding text, subtitles, a logo or sound; trimming, merging, converting, removing silences or backgrounds; cloning a consenting voice; separating vocals and music; downloading owned social videos; reading documents; or editing, cleaning up and geotagging images."
 ---
 
 # Video Studio with Anaella

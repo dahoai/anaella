@@ -1,6 +1,6 @@
 ---
 name: anaella
-description: How to use Anaella's tools (find, explain, do) and the user's connected accounts safely. Use whenever a task needs Anaella: web search and page reading, company research, stock media and creative, Search Console, Analytics, Meta or Google Ads, WordPress or Inkwire sites, Business Profile reviews, calendars, Calendly and Cal.com booking pages, Sheets, Drive, Docs, Slack, Gmail, Outlook or IMAP mail, Stripe or PayPal, the business's books, n8n, any connected MCP server, a phone number (texts and AI calls), the user's own phone (Anaella Link) or Mac (Anaella for Mac), a meeting bot, an advisory council for decisions, short videos, media editing, captions, voice-overs, transcripts, documents, PDF forms and e-signatures, social posts, comments and DMs, Reddit, Upwork, TikTok, the link-in-bio page, RSS, short links, watches and automations. Also when an Anaella call fails with channel_required, reconnect_required or rate_limited.
+description: "How to use Anaella's tools (find, explain, do) and the user's connected accounts safely. Use whenever a task needs Anaella: web search and page reading, company research, stock media and creative, Search Console, Analytics, Meta or Google Ads, WordPress or Inkwire sites, Business Profile reviews, calendars, Calendly and Cal.com booking pages, Sheets, Drive, Docs, Slack, Gmail, Outlook or IMAP mail, Stripe or PayPal, the business's books, n8n, any connected MCP server, a phone number (texts and AI calls), the user's own phone (Anaella Link) or Mac (Anaella for Mac), a meeting bot, an advisory council for decisions, short videos, media editing, captions, voice-overs, transcripts, documents, PDF forms and e-signatures, social posts, comments and DMs, Reddit, Upwork, TikTok, the link-in-bio page, RSS, short links, watches and automations. Also when an Anaella call fails with channel_required, reconnect_required or rate_limited."
 ---
 
 # Using Anaella
@@ -73,7 +73,7 @@ These tools act in the user's name (`explain` says `readOnly: false` for every w
 - **Money**: `payments.request.create` and the `stripe.*` / `paypal.*` writes (invoices,
   refunds, cancellations), `ads.meta.ad.create`, `ads.meta.entity.update` and the `ads.google.*` writes (new Search or Performance Max campaign, campaign, negatives, keywords, ad, conversion goal, audiences) (ad spend; `dryRun` validates first),
   `call.create` and `meeting.bot.join` (billed per minute).
-- **Public or seen by others**: `social.post.create` / `.update` / `.delete`,
+- **Public or seen by others**: `social.post.create` / `.update` / `.delete` / `.unpublish` (takes a live post down),
   `social.comments.reply` / `.delete`, `social.messages.send` (a DM), `reviews.reply`,
   `business.post.create` (posts now; to schedule one, `social.post.create` with the Business Profile in `channels` and `when`) / `.delete`, `business.location.update` (hours, phone, website on Google), `bio.update`, `email.message.send`, `email.draft.send`, `email.message.schedule`, `email.scheduled.cancel`, `sms.message.send`, `document.sign`, `document.signature_request.create` / `.cancel`,
   `calendar.event.create` / `.update` / `.delete` / `.respond` (attendees are notified),

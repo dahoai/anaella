@@ -1,6 +1,6 @@
 ---
 name: ads-report
-description: Audit, summarize and fix paid ads on the user's connected Meta (Facebook/Instagram) and Google Ads accounts through Anaella: spend, results and cost per result, best and worst campaigns, wasted search spend and negative keywords, kill or scale verdicts, anomalies (spend spikes, delivery drops, stopped conversions), why an account is not serving, competitors' Meta ads, A/B test winners, landing page audits, PPC maths, and applying the agreed changes. Use when the user asks for an ads audit or review, how their ads are doing, where budget is wasted, what to pause or scale, what competitors run, why ads stopped, whether a test has a winner, to make the recommended changes, or to create a Google Search, Performance Max or Meta campaign.
+description: "Audit, summarize and fix paid ads on the user's connected Meta (Facebook/Instagram) and Google Ads accounts through Anaella: spend, results and cost per result, best and worst campaigns, wasted search spend and negative keywords, kill or scale verdicts, anomalies (spend spikes, delivery drops, stopped conversions), why an account is not serving, competitors' Meta ads, A/B test winners, landing page audits, PPC maths, and applying the agreed changes. Use when the user asks for an ads audit or review, how their ads are doing, where budget is wasted, what to pause or scale, what competitors run, why ads stopped, whether a test has a winner, to make the recommended changes, or to create a Google Search, Performance Max or Meta campaign."
 ---
 
 # Ads report with Anaella

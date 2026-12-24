@@ -4,8 +4,8 @@ Connects [Hermes Agent](https://hermes-agent.nousresearch.com) to [Anaella](http
 one API for agents: typed tools (web research, SEO, images and video, documents and e-signatures)
 plus one MCP server for the accounts you connect (Gmail, Outlook or any IMAP mailbox, Google and
 Outlook calendars, Drive, Docs and Sheets, Slack, Search Console, Google Analytics, Meta and Google
-Ads, Business Profile reviews, Stripe, PayPal, n8n, WordPress and Ghost sites, a phone number, a meeting bot and 10 social
-networks), plus 38 workflow skills.
+Ads, Business Profile reviews, Stripe, PayPal, n8n, WordPress and Inkwire sites, a phone number, a meeting bot and 10 social
+networks), plus 39 workflow skills.
 
 This folder is the Hermes build of the [Anaella agent plugin](https://github.com/dahoai/anaella):
 an [Agent Plugins v1](https://agent-plugins.org/specification) package (`plugin.json`, `mcp.json`
@@ -29,7 +29,7 @@ and Antigravity; only the MCP server differs, running locally with your API key.
    hermes plugins enable anaella
    ```
 
-The MCP server runs locally with `npx -y @anaella/mcp@0.17.2`, so Node.js 20 or later and npm are
+The MCP server runs locally with `npx` at the exact `@anaella/mcp` version set in `mcp.json`, so Node.js 20 or later and npm are
 needed. The key works in chat, cron jobs and the messaging gateway alike: there is no browser
 sign-in.
 
@@ -39,9 +39,8 @@ send you.
 
 ## What it gives Hermes
 
-Seven MCP tools: `find`, `explain` and `do` cover the whole Anaella catalog (about 180
-capabilities), plus `get_job`, `list_accounts`, `connect_account` and
-`remove_account`. The skills load on demand as `anaella:<skill>`:
+Eight MCP tools: `find`, `explain` and `do` cover the whole Anaella catalog, plus `get_job`,
+`preview_post`, `list_accounts`, `connect_account` and `remove_account`. The skills load on demand as `anaella:<skill>`:
 
 | Skill | What it does |
 |-------|--------------|

@@ -1,6 +1,6 @@
 ---
 name: anaella
-description: How to use Anaella's tools (find, explain, do) and the user's connected accounts safely. Use whenever a task needs Anaella: web search and page reading, company research, stock media and creative, Search Console, Analytics, Meta or Google Ads, WordPress or Inkwire sites, Business Profile reviews, calendars, Calendly and Cal.com booking pages, Sheets, Drive, Docs, Slack, Gmail, Outlook or IMAP mail, Stripe or PayPal, the business's books, n8n, any connected MCP server, a phone number (texts and AI calls), the user's own phone through Anaella Link, a meeting bot, an advisory council for decisions, short videos, media editing, captions, voice-overs, transcripts, documents, PDF forms and e-signatures, social posts, comments and DMs, Reddit, Upwork, TikTok, the link-in-bio page, RSS, short links, watches and automations. Also when an Anaella call fails with channel_required, reconnect_required or rate_limited.
+description: How to use Anaella's tools (find, explain, do) and the user's connected accounts safely. Use whenever a task needs Anaella: web search and page reading, company research, stock media and creative, Search Console, Analytics, Meta or Google Ads, WordPress or Inkwire sites, Business Profile reviews, calendars, Calendly and Cal.com booking pages, Sheets, Drive, Docs, Slack, Gmail, Outlook or IMAP mail, Stripe or PayPal, the business's books, n8n, any connected MCP server, a phone number (texts and AI calls), the user's own phone (Anaella Link) or Mac (Anaella for Mac), a meeting bot, an advisory council for decisions, short videos, media editing, captions, voice-overs, transcripts, documents, PDF forms and e-signatures, social posts, comments and DMs, Reddit, Upwork, TikTok, the link-in-bio page, RSS, short links, watches and automations. Also when an Anaella call fails with channel_required, reconnect_required or rate_limited.
 ---
 
 # Using Anaella
@@ -23,7 +23,7 @@ it through the Anaella MCP server's tools.
    `output`. Async ones (images, videos, transcripts) return a queued job: pass `wait: true` or poll
    with **job**.
 
-Ids you'll use often: `web.search`, `web.page.read`, `web.brand.read`, `gsc.queries.list`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
+Ids you'll use often: `web.search`, `web.page.read`, `web.handoff.create` / `web.handoff.get` (the user passes a captcha or signs in, you read the page), `web.brand.read`, `gsc.queries.list`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
 `analytics.report`, `seo.keywords.ideas`, `seo.serp.get`, `seo.domain.overview`, `seo.backlinks.summary`,
 `seo.ai.mentions`, `seo.site.audit`, `seo.site.certificate` (SSL expiry and trust; watchable), `seo.ai.readiness`, `seo.content.brief`, `seo.page.speed`, `gsc.rankings.list`, `gsc.content.audit`, `ads.meta.insights.get`, `ads.google.query`, `ads.pulse.get`, `ads.budget.review`, `ads.google.wasted_spend`, `ads.competitors.list`, `ads.google.organic_overlap`, `ads.audit.run`, `ads.account.status`, `ads.changes.list`, `ads.conversions.list`, `ads.google.creative.review`, `ads.test.evaluate`, `ads.landing.audit`, `ads.math.calculate`, `reviews.list`,
 `reviews.reply`, `business.post.create`, `calendar.availability.get`, `calendar.event.create`, `booking.bookings.list`, `booking.link.create`, `email.messages.list`,
@@ -32,7 +32,7 @@ Ids you'll use often: `web.search`, `web.page.read`, `web.brand.read`, `gsc.quer
 `social.post.analytics`, `social.analytics.get`, `social.followers.get`, `social.audience.analyze` / `x.followers.analyze` (who follows or comments, sorted into groups), `media.upload`, `social.comments.list`,
 `social.comments.reply`, `social.comments.delete`, `social.post.unpublish` (take a published post down), `facebook.search`, `reddit.search`, `reddit.post.get`, `reddit.posts.list`,
 `reddit.subreddit.get`, `reddit.subreddits.search`, `reddit.subreddit.flairs.list`, `reddit.user.get`, `payments.request.create`, `stripe.customers.list`,
-`stripe.refund.create`, `paypal.invoices.list`, `finance.report`, `finance.entries.import`, `finance.entry.create`, `finance.payments.sync`, `n8n.workflows.list`, `n8n.workflow.run`, `mcp.tools.list`, `mcp.<server>.<tool>`, `link.screen`, `link.tap`, `link.type`, `link.do`, `link.notifications` (the user's own phone, see `phone-control`),
+`stripe.refund.create`, `paypal.invoices.list`, `finance.report`, `finance.entries.import`, `finance.entry.create`, `finance.payments.sync`, `n8n.workflows.list`, `n8n.workflow.run`, `mcp.tools.list`, `mcp.<server>.<tool>`, `computer.screen`, `computer.do`, `computer.open_file`, `link.screen`, `link.tap`, `link.type`, `link.do`, `link.notifications` (the user's own phone, see `phone-control`),
 `sms.message.send`, `sms.messages.list`, `call.create`, `call.get`, `calls.list`,
 `meeting.bot.join`, `meeting.bot.say`, `meeting.bot.stop`, `meeting.get`, `meetings.list`,
 `content.repurpose`, `media.video.create`, `media.video.captions.add`, `video.motion.check`, `video.motion.render`, `video.motion.variants`, `media.audio.speech`,
@@ -86,7 +86,7 @@ These tools act in the user's name (`explain` says `readOnly: false` for every w
 - **Changes the live website**: `cms.content.create` / `.update` / `.delete`, `cms.media.upload` / `.update`, `cms.term.create`, `cms.comment.moderate`, `cms.revision.restore` (undo), `cms.request` (run `cms.content.update` or `cms.revision.restore` with `dryRun` first and show the before and after).
 - **Hard to undo**: `email.message.update` (archive, trash, labels), `sheets.update` / `.clear`,
   `docs.replace`, `youtube.video.update`, `docs.edit` (run it with `dryRun` first and show the changes), `slides.update`, `drive.file.update`, `n8n.workflow.*` / `n8n.execution.*` / `n8n.table.*`
-  changes, every `mcp.*` tool except those `explain` marks `readOnly: true` (they run in the user's other services), every `link.*` tool `explain` doesn't mark `readOnly: true` (it acts on the user's own phone; only the person who connected it can use it), `phone.answering.update` (how their number answers calls), `automation.create` /
+  changes, every `mcp.*` tool except those `explain` marks `readOnly: true` (they run in the user's other services), every `link.*` tool `explain` doesn't mark `readOnly: true` (it acts on the user's own phone; only the person who connected it can use it), every `computer.*` tool that acts on the user's Mac (the Mac itself also asks its owner before anything important), `phone.answering.update` (how their number answers calls), `automation.create` /
   `.update` / `.action.decide`.
 
 Creating new things that only the user sees (`docs.create`, `sheets.create`, `slides.create`, `forms.create` (sharing its link is the user's call), `drive.file.upload`,

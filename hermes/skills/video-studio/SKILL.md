@@ -70,7 +70,8 @@ resource whose `id` goes straight into `social.post.create`.
 - **Captions on the user's own video**: `media.video.captions.add` (free, 20 a day). Any video
   takes the 8 plain `style`s (classic, karaoke, highlight...). A vertical video up to 90 s in English,
   French, Spanish, Portuguese or German also takes the animated Video library looks: `mint_pill`,
-  `ink_strip`, `expanding_pill`, `amber_glow`, `mixed_type`, which highlight the key words.
+  `gold_word`, `marker_word`, `clean_white` and 13 more, which highlight the key words (`explain` says
+  how each one looks; offer the user two or three that fit the video).
   Misheard names are common, so for those looks hear first: `media.video.captions.words` (free)
   returns `words` and `keyWords` without making a video; show the user the text, correct it
   (keep each word's `start` and `end`), then pass both to `media.video.captions.add` with the

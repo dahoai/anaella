@@ -43,7 +43,11 @@ resource whose `id` goes straight into `social.post.create`.
   `count` best self-contained moments, crops them to 9:16 and captions them; `instructions`
   steers the choice ("the pricing advice"). Each comes with a `title`, `hook` and `score`. Show
   the user the picks; `cut: false` returns only the picks, cheaper. $0.01 a minute of video plus
-  $0.04 a short. Not for YouTube links: ask for the file.
+  $0.04 a short. Not for YouTube links: ask for the file. `captionStyle` also takes the animated
+  Video library looks (`gold_word`, `mint_pill`...) at the same price, with `highlightColor` for the
+  user's brand colour. Tell the user when a short came back in the plain look instead, or with no
+  captions (its `captionStyle` says `bounce` or `none`): for example over 90 seconds, or in a language
+  those looks can't write. For `none`, run `media.video.captions.add` on it.
 - **A photo into a video**: `media.video.from_image` (slow zoom or pan, `duration`, `aspect`,
   optional `music` mood or own audio). Free. Several joined with `media.video.merge` make a
   slideshow.

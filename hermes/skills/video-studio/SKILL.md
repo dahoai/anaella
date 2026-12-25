@@ -1,6 +1,6 @@
 ---
 name: video-studio
-description: "Make and edit videos with Anaella: reels from job photos, self-install or before-and-after animations, narrated videos from an article or script, shorts from long recordings, talking-head clips, captions, hooks, voice-overs, music and transcripts. Use for Video Studio, content to video, repurposing an article, podcast, document or video into posts, reels, TikToks or Shorts; animating photos; adding text, subtitles, a logo or sound; trimming, merging, converting, removing silences or backgrounds; cloning a consenting voice; separating vocals and music; downloading owned social videos; reading documents; or editing, cleaning up and geotagging images."
+description: "Make and edit videos with Anaella: reels from job photos, self-install or before-and-after animations, narrated videos from an article or script, shorts from long recordings, talking-head clips, captions, hooks, voice-overs, music, sound effects and transcripts. Use for Video Studio, content to video, repurposing an article, podcast, document or video into posts, reels, TikToks or Shorts; animating photos; adding text, subtitles, a logo or sound; trimming, merging, converting, removing silences or backgrounds; cloning a consenting voice; separating vocals and music; downloading owned social videos; reading documents; or editing, cleaning up and geotagging images."
 ---
 
 # Video Studio with Anaella
@@ -67,7 +67,18 @@ resource whose `id` goes straight into `social.post.create`.
   the photo and the script first. Only a photo of someone who agreed, or a generated person; a
   generated person never poses as a real customer or a real testimonial, and the post says the
   presenter is computer-generated.
-- **Captions on the user's own video**: `media.video.captions.add` (free, 20 a day).
+- **Captions on the user's own video**: `media.video.captions.add` (free, 20 a day). Any video
+  takes the 8 plain `style`s (classic, karaoke, highlight...). A vertical video up to 90 s in English,
+  French, Spanish, Portuguese or German also takes the animated Video library looks: `mint_pill`,
+  `ink_strip`, `expanding_pill`, `amber_glow`, `mixed_type`, which highlight the key words.
+  Misheard names are common, so for those looks hear first: `media.video.captions.words` (free)
+  returns `words` and `keyWords` without making a video; show the user the text, correct it
+  (keep each word's `start` and `end`), then pass both to `media.video.captions.add` with the
+  same `style`. The user can see the looks playing and do all of this themselves in the app,
+  under Library > Video library.
+- **Sound effects at a moment** (a whoosh on a cut, a pop on a title): `media.sounds.list` gives the
+  40 sounds, `media.video.sounds.add` places up to 20 at chosen seconds (free, 100 a day). A sound with
+  a `peakAt` builds up: start it that much before the moment it should land on. A few per video.
 - **Text on a video** (a hook, a title, labels): `media.video.text.add` takes 1-30 `texts`,
   each with `start` / `end` seconds, a `style` (classic, box, dark_box, neon, meme, headline,
   typewriter, minimal), a `position` clear of the apps' buttons (or `x`/`y`) and an `animation`

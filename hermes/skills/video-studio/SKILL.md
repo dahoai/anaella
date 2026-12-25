@@ -75,7 +75,8 @@ resource whose `id` goes straight into `social.post.create`.
   Misheard names are common, so for those looks hear first: `media.video.captions.words` (free)
   returns `words` and `keyWords` without making a video; show the user the text, correct it
   (keep each word's `start` and `end`), then pass both to `media.video.captions.add` with the
-  same `style`. The user can see the looks playing and do all of this themselves in the app,
+  same `style`. The highlights take the user's brand colour with `highlightColor` (`#1D4ED8`); left
+  out, the style keeps its own. The user can see the looks playing and do all of this themselves in the app,
   under Library > Video library.
 - **Sound effects at a moment** (a whoosh on a cut, a pop on a title): `media.sounds.list` gives the
   40 sounds, `media.video.sounds.add` places up to 20 at chosen seconds (free, 100 a day). A sound with

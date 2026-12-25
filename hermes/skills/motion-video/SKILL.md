@@ -19,10 +19,10 @@ images (`media.video.create`), captions on their own clip (`media.video.captions
 | Tool | Does | Price |
 |---|---|---|
 | `video.motion.reference` | the film reference: `topic` api, audio, launch, style-<look>, example-<look> (looks: studio, premium, bold, tech) | free |
-| `video.motion.assets` | trims logos, cuts product photos out of a plain backdrop, reads brand colours, suggests a device for each screenshot; returns each asset's `mediaId` and `meta`, plus a `preview` | $0.01 |
-| `video.motion.check` | renders the whole film's key moments to a contact sheet, or with `at` (up to 8 seconds) only those moments full size; the audio report; or the error with its file and line | $0.01 |
-| `video.motion.render` | the MP4: 1080p H.264, AAC 48 kHz, -14 LUFS, in the media library | $0.10 |
-| `video.motion.variants` | the same film again as up to 5 more MP4s: another `format` and/or other `data` (hook, CTA, language, colours) | $0.10 each |
+| `video.motion.assets` | trims logos, cuts product photos out of a plain backdrop, reads brand colours, suggests a device for each screenshot; returns each asset's `mediaId` and `meta`, plus a `preview` | free |
+| `video.motion.check` | renders the whole film's key moments to a contact sheet, or with `at` (up to 8 seconds) only those moments full size; the audio report; or the error with its file and line | free, 100 a day |
+| `video.motion.render` | the MP4: 1080p H.264, AAC 48 kHz, -14 LUFS, in the media library | free, 20 a day |
+| `video.motion.variants` | the same film again as up to 5 more MP4s: another `format` and/or other `data` (hook, CTA, language, colours) | free, 5 calls a day |
 
 All but the reference are async: pass `wait: true` to `do`, or poll `get_job`. A render
 takes one to two minutes.
@@ -91,7 +91,7 @@ With this plugin installed the reference files are next to this skill
    needs: other formats (vertical for Reels / TikTok / Shorts, square, landscape for YouTube and
    the website), other hooks to test, another CTA, another language. They are one
    `video.motion.variants` call with the same input plus `variants` (each a `format` and/or the
-   `data` keys that change), $0.10 each. Check each new format once with `video.motion.check`
+   `data` keys that change), free. Check each new format once with `video.motion.check`
    (`format` changed) before, since the layout moves; new words of a similar length need no new
    check. Post with `social.post.create` (see `social-publish`) only after an explicit yes on the
    exact video, text, accounts and time.

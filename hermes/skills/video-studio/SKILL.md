@@ -15,7 +15,7 @@ resource whose `id` goes straight into `social.post.create`.
   `mediaId`, and the `platforms` (x, linkedin, instagram, threads, newsletter, blog…). It
   returns `ideas` and per platform `text` (plus `items` for a thread or carousel). $0.05.
 - **Audio or video → text**: `media.transcribe` with a file or a TikTok / Instagram / X /
-  Facebook link (`srt: true` for subtitles). $0.01 a minute.
+  Facebook link (`srt: true` for subtitles). Free.
 - **YouTube → text**: `youtube.transcript.get` (uses the video's captions; usually free, $0.005 when YouTube
   turns the first source away and a second one fetches them).
 - **PDF (scanned too), Word, slides, spreadsheet, a photo or screenshot of text, a web page →
@@ -45,7 +45,7 @@ resource whose `id` goes straight into `social.post.create`.
   the user the picks; `cut: false` returns only the picks, cheaper. $0.01 a minute of video plus
   $0.04 a short. Not for YouTube links: ask for the file.
 - **A photo into a video**: `media.video.from_image` (slow zoom or pan, `duration`, `aspect`,
-  optional `music` mood or own audio). $0.02. Several joined with `media.video.merge` make a
+  optional `music` mood or own audio). Free. Several joined with `media.video.merge` make a
   slideshow.
 - **A new AI clip** (a scene that doesn't exist yet, or a photo brought to life with real
   motion): `media.video.generate` from a `prompt` (what happens, the camera, the style), with an
@@ -67,21 +67,21 @@ resource whose `id` goes straight into `social.post.create`.
   the photo and the script first. Only a photo of someone who agreed, or a generated person; a
   generated person never poses as a real customer or a real testimonial, and the post says the
   presenter is computer-generated.
-- **Captions on the user's own video**: `media.video.captions.add` ($0.10).
+- **Captions on the user's own video**: `media.video.captions.add` (free, 20 a day).
 - **Text on a video** (a hook, a title, labels): `media.video.text.add` takes 1-30 `texts`,
   each with `start` / `end` seconds, a `style` (classic, box, dark_box, neon, meme, headline,
   typewriter, minimal), a `position` clear of the apps' buttons (or `x`/`y`) and an `animation`
-  (fade, pop, slide_up, typewriter). $0.02. Keep a hook short and on screen for the first 2-3 s.
+  (fade, pop, slide_up, typewriter). Free. Keep a hook short and on screen for the first 2-3 s.
 - **Text on a photo** (a hook on a stock photo, a pin title, a quote card): `media.image.text.add`
   takes 1-10 `texts` in the same styles, plus `aspect` (4:5 for Instagram, Facebook and Threads,
   1:1 for LinkedIn, 2:3 for Pinterest, 9:16 for stories), `shade` (top, bottom or full: keeps
   white text readable) and per text `highlight` (words drawn in `accent`, default yellow). Text
-  wraps and shrinks to fit. $0.01. A stock photo needs a hook; on a real photo of the work keep
+  wraps and shrinks to fit. Free. A stock photo needs a hook; on a real photo of the work keep
   it short.
 - **Voice-over**: `media.audio.speech` (`text`, `language`, `voice`; `words: true` adds when
   each word is said); put it under a video with `media.video.audio.add` (`audioMediaId`).
 - **Music**: `media.video.audio.add` with `music` (a mood) puts a royalty-free library track
-  under a video, quiet and looped ($0.02); `media.music.list` lists the tracks (free).
+  under a video, quiet and looped (free); `media.music.list` lists the tracks (free).
   `media.music.generate` composes new music from a description: a 30 s clip ($0.06) or a
   3-minute song ($0.12), instrumental unless they want vocals (`lyrics`).
 - **Voice and music apart**: `media.audio.stems` splits a song or a video's sound into
@@ -90,7 +90,7 @@ resource whose `id` goes straight into `social.post.create`.
   clean a voice before `media.voice.create` or transcription, drop the music to dub, or make
   an instrumental. A little music can stay in the voice; say so if it matters.
 - **Dead air**: `media.silence.remove` cuts the pauses out of a voice-over, podcast or
-  talking-head video ($0.02; `listOnly: true` only lists them).
+  talking-head video (free; `listOnly: true` only lists them).
 - **The user's own voice**: `media.voice.create` saves a 5-30 s recording as a voice, only with
   consent: read them the statement `explain` gives and set `consent: true` after they confirm
   it is their voice or they have the speaker's permission. Then `media.audio.clone`
@@ -98,9 +98,9 @@ resource whose `id` goes straight into `social.post.create`.
   recording's language) reads any text in it: $0.25 up to 1,000 characters, $0.05 per
   1,000 more. `media.voices.list` / `media.voice.delete` manage them.
 - **Edit**: `media.video.trim`, `media.video.merge`, `media.video.frames` (thumbnails or
-  carousel slides; `sheet: true` adds a contact sheet), `media.convert` (MOV→MP4, HEIC→JPG, a lighter file), `$0.01` each.
+  carousel slides; `sheet: true` adds a contact sheet), `media.convert` (MOV→MP4, HEIC→JPG, a lighter file). All free.
 - **Branding**: `media.watermark.add` puts a logo (`logoMediaId`, a transparent PNG) on a photo
-  or a video, in one of 9 `position`s at a `width` and `opacity`. $0.01 a photo, $0.02 a video.
+  or a video, in one of 9 `position`s at a `width` and `opacity`. Free.
   `media.video.overlay` lays a full-frame layer or a green-screen video (`mode: colorkey`).
 - **Photo location**: `media.image.geotag` reads a photo's GPS and place, writes one
   (`latitude`/`longitude` or a `place`, e.g. for Google Business photos) or removes it before
@@ -128,8 +128,8 @@ footage of the work being performed. No promise of views or virality.
    aspect. If they do not, request aligned/cropped photos; `media.convert` changes format,
    not crop. Do not fabricate missing construction steps from one photo: edits can shift
    the room. Aim for 20–40 s; choose the number of transitions and supported duration to fit.
-2. **Estimate.** Use `explain` for current tool prices. List clips, frame checks ($0.01 each),
-   merge ($0.01), hook ($0.02) and music bed ($0.02), plus any optional work. If the configured
+2. **Estimate.** Use `explain` for current tool prices. List the clips and any paid optional work;
+   frame checks, merge, hook and library music bed are free. If the configured
    per-second rate is unavailable, quote the $2 maximum per clip, never a guessed model price.
    Get approval for the plan and total spending ceiling, including retries, before generation.
 3. **One preview first.** `media.video.generate` with photo N as `imageMediaId`, photo N+1 as

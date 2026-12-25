@@ -8,7 +8,7 @@ description: Remake a launch film the user likes, shot by shot, for their own pr
 Read the `anaella` skill and the `motion-video` skill first: the film is built and rendered with
 `video.motion.*` exactly as there, and its hard rules hold (their assets untouched, honest
 claims, words in `data`, nothing from the network). This skill decides what the film shows.
-Spend: `media.breakdown` $0.10, each `video.motion.check` $0.01, the render $0.10. A film with
+Spend: `media.breakdown` $0.10; the checks and the render are free. A film with
 filmed or talking shots costs more (AI clips, talking video, voice): add it up from
 **Shot tools** below and say it first.
 
@@ -36,7 +36,7 @@ its words, colours, format or language later with `video.motion.variants`.
 (each with its start, end, what is on screen, the on-screen words and the stills it rests on),
 `hook`, `type`, `colour`, `endCard` and `uncertainty`, and look at the `stills` (download their
 links if your tools show images). Cut times are exact (its `shots` and `cuts`); times inside a
-shot are only as exact as its stills: for a move you need more exactly, `media.video.frames` with up to 10 `timestamps` around it ($0.01) gives
+shot are only as exact as its stills: for a move you need more exactly, `media.video.frames` with up to 10 `timestamps` around it (free) gives
 stills there.
 
 Write a beat list before any code: one row for every change you can see (a card or label
@@ -101,21 +101,21 @@ Use this when the reference mixes kinds of shots, for example filmed footage plu
 
 | The shot in the reference | Make it with | What it can do | Cost |
 |---|---|---|---|
-| Type, cards, screenshots in a device, logo, end card, any motion graphics | `video.motion.render` (a run of such shots is one film) | Exact layout, timing and moves; the brand's assets; 15, 20 or 30 s; every format | $0.10 a film, $0.01 a check |
+| Type, cards, screenshots in a device, logo, end card, any motion graphics | `video.motion.render` (a run of such shots is one film) | Exact layout, timing and moves; the brand's assets; 15, 20 or 30 s; every format | free |
 | A person talking to camera (UGC, founder, presenter) | `media.video.talking` | One face from a photo, lips matched to the speech; up to 30 s; shape follows the photo | about $0.065 a second (turbo), $0.13 (standard) |
 | Filmed action or a scene with no talking (hands at work, a street, a product in use, b-roll) | The user's own footage if they have it. Otherwise `media.video.generate` from a `prompt`, or from a start frame (`imageMediaId`) | AI clip up to 8 s, 9:16 or 16:9; the model may round the length | about $0.05 to $0.25 a second |
-| A still photo with a slow move (zoom, pan) | `media.video.from_image` | Ken Burns move over one image, 1 to 60 s, any shape; no AI | $0.02 |
+| A still photo with a slow move (zoom, pan) | `media.video.from_image` | Ken Burns move over one image, 1 to 60 s, any shape; no AI | free |
 | A picture the user doesn't have (a scene, a product in a setting) | `media.image.generate`, then `media.video.from_image` or `media.video.generate` with it as the start frame | | $0.01 to $0.10 an image |
-| The voice-over | `media.audio.speech` (a stock voice), or `media.audio.clone` with the user's saved voice | Word timings for captions | $0.01 per 1,000 characters; clone $0.25 up to 1,000 |
-| The music bed | `media.music.generate` (a new piece) or the library (`media.music.list`, `media.video.audio.add` with a mood) | Never the reference's music | $0.06 a clip, $0.12 a song; library $0.02 |
+| The voice-over | `media.audio.speech` (a stock voice), or `media.audio.clone` with the user's saved voice | Word timings for captions | free; clone $0.25 up to 1,000 |
+| The music bed | `media.music.generate` (a new piece) or the library (`media.music.list`, `media.video.audio.add` with a mood) | Never the reference's music | $0.06 a clip, $0.12 a song; library free |
 | The sound of the user's own film (keep its music, replace the voice; or the opposite) | `media.audio.stems` on their film, then use the `music` or `vocals` stem | Only for a film the user owns | $0.10 |
-| Captions burned in | `media.video.captions.add` on the finished film | Styles, position, transcript and SRT | $0.10 |
+| Captions burned in | `media.video.captions.add` on the finished film | Styles, position, transcript and SRT | free |
 
 ## Putting a mixed film together
 
 1. Make the shots in the reference's order. Each run of graphics shots in a row is one motion film. Every other shot is its own clip, at the reference's length for that shot (`shots` in `media.breakdown` gives exact cut times).
 2. Keep one shape for everything: the reference's shape, or the one the user picked. A talking video takes its shape from the photo, so crop the photo to that shape first.
-3. Join the clips with `media.video.merge` ($0.01), up to 10 clips in order. Use `transition: none` for the reference's hard cuts. Use `fade` or `dissolve` only where the reference fades.
+3. Join the clips with `media.video.merge` (free), up to 10 clips in order. Use `transition: none` for the reference's hard cuts. Use `fade` or `dissolve` only where the reference fades.
 4. Lay the sound in the same `media.video.merge` call: `audioId` with the voice-over or the music. `audioMode: replace` drops the clips' own sound; `mix` keeps it under the track. To have both a voice-over and music, merge with the voice first, then `media.video.audio.add` with the music, so it sits quietly under the voice.
 5. Add captions last (`media.video.captions.add`) if the reference has them.
 

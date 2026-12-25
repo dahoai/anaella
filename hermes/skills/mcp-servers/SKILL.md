@@ -1,6 +1,6 @@
 ---
 name: mcp-servers
-description: Use the tools of any MCP server the user connected to Anaella (Notion, Linear, Jira, Airtable, Zapier, Canva, Webflow, Supabase, Sentry and 46 more known services, or a company's own server) — connect one with a token or by signing in, find its tools, run them, and handle sign-in that expires. Use when the user wants an agent to work with a service that has an MCP server, asks to "connect an MCP server", or an `mcp.<server>.<tool>` id shows up in `find`.
+description: Use the tools of any MCP server the user connected to Anaella (Notion, Linear, Jira, Airtable, Zapier, Canva, Webflow, Supabase, Sentry and 45 more known services, or a company's own server) — connect one with a token or by signing in, find its tools, run them, and handle sign-in that expires. Use when the user wants an agent to work with a service that has an MCP server, asks to "connect an MCP server", or an `mcp.<server>.<tool>` id shows up in `find`.
 ---
 
 # MCP servers with Anaella
@@ -20,8 +20,8 @@ through `do`, and work from the in-app agent, the CLI and the API as well.
    - A server with its own sign-in page needs no token: leave out the credentials and give the
      user the link. The connect page lists the known ones, so they pick the service and sign in
      with one click: Notion, Linear, Jira & Confluence, monday.com, ClickUp, Todoist, Airtable,
-     Attio, Close, Fireflies, Granola, Cal.com, Calendly, Jotform, Miro, Zapier,
-     Klaviyo, Mailchimp, Canva, Webflow, Wix, Tavily, Apify, Simplescraper, Octagon, Cloudflare
+     Attio, Close, Fireflies, Granola, Jotform, Miro, Zapier,
+     Klaviyo, Mailchimp, Canva, Kling AI (Global for kling.ai accounts, China for klingai.com accounts), Webflow, Wix, Tavily, Apify, Simplescraper, Octagon, Cloudflare
      (Radar, Workers, Observability, Browser Rendering), Supabase, Neon, Prisma Postgres, Algolia,
      Egnyte, Dodo Payments, Sentry, GitLab, Netlify, Railway, DigitalOcean, Buildkite,
      Postman, Jam, Stytch, Honeycomb, Globalping, Turkish Airlines. Any other server:
@@ -32,7 +32,7 @@ through `do`, and work from the in-app agent, the CLI and the API as well.
      `https://mcp.deepwiki.com/mcp`, Hugging Face `https://huggingface.co/mcp`, Context7
      `https://mcp.context7.com/mcp`, Microsoft Learn `https://learn.microsoft.com/api/mcp`,
      Cloudflare Docs `https://docs.mcp.cloudflare.com/mcp`.
-   - Slack, Stripe, PayPal and phone numbers are Anaella's own accounts, not MCP servers: connect
+   - Slack, Stripe, PayPal, Calendly, Cal.com and phone numbers are Anaella's own accounts, not MCP servers: connect
      those as their own platform.
    - A refusal says why (private address, token rejected, no sign-in offered): relay it plainly.
 3. **Find its tools.** `find` with what the user wants, or `mcp.tools.list` for everything the

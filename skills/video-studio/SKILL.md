@@ -85,6 +85,12 @@ resource whose `id` goes straight into `social.post.create`.
 - **Sound effects at a moment** (a whoosh on a cut, a pop on a title): `media.sounds.list` gives the
   40 sounds, `media.video.sounds.add` places up to 20 at chosen seconds (free, 100 a day). A sound with
   a `peakAt` builds up: start it that much before the moment it should land on. A few per video.
+- **A ready-made animation with the user's words** (a hook, a number, a checklist, a review, prices, a call to
+  action; full screen, 3-10 s, silent): `media.animations.list` gives the 20, with the `fields` each takes and
+  an example; `media.video.animation.create` makes one (free, 20 a day) over any of 10 backgrounds, with the
+  user's brand colour as `highlightColor`. Good as an opening, an ending or a cutaway: join clips with
+  `media.video.merge`, then add music or sounds. Only real numbers, reviews and conversations: never invent one.
+  English, French, Spanish, Portuguese and German, no emoji. The user can fill them in themselves under Library > Video library.
 - **Text on a video** (a hook, a title, labels): `media.video.text.add` takes 1-30 `texts`,
   each with `start` / `end` seconds, a `style` (classic, box, dark_box, neon, meme, headline,
   typewriter, minimal), a `position` clear of the apps' buttons (or `x`/`y`) and an `animation`

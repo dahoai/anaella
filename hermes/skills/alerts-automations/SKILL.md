@@ -31,5 +31,7 @@ Drive and Business Profile push new items within seconds. Then read `watch.event
 - `maxRunsPerDay` (default 20). Runs are billed in AI credits.
 
 Before creating one, show the user the trigger, instructions, tools, accounts and approval mode and get a
-yes. Try it right away with `automation.test`. List or change them with `automation.list` and
+yes. Its tools' accounts must be connected first: a tool with none is refused. Create it with `active: false`,
+run `automation.test`, read that run with `automation.runs.list` (`runId`, `waitSeconds: 45`), tell the user what the test did, and turn it on with `automation.update`
+(`active: true`) once they agree. A test never sends or changes anything. List or change them with `automation.list` and
 `automation.update`.

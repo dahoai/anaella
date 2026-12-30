@@ -27,7 +27,11 @@ step 6, and only with the user's yes.
    user's target CPA or ROAS first, else they are judged against the account's own average):
    - `ads.pulse.get` (Google or Meta account): anything broken right now? Spend spike, delivery
      drop, CPA up, conversions stopped, and on Google yesterday's changes made outside the API
-     (someone in the web UI, auto-applied recommendations). Start here.
+     (someone in the web UI, auto-applied recommendations). Start here. `campaigns` runs the
+     same checks on each campaign, plus `stopped_showing` and `cpc_up`: one campaign can stop
+     while the others hide it. Read `expected` before raising an alarm: true means a person's
+     own change (`cause`: what, who, when) accounts for it, so mention it calmly. A `cause`
+     with `expected: false` is where to look first, not an excuse.
    - `ads.budget.review` (Google or Meta account, `targetCpa` / `targetRoas`): a verdict per
      campaign (kill, restart, no_delivery, raise_budget, reduce, fix_bidding, scale, hold,
      insufficient_data) with the reason and the exact change. Scale in 20% steps only.
@@ -40,6 +44,9 @@ step 6, and only with the user's yes.
    - `ads.google.wasted_spend` (Google): searches and 1-3 word phrases that cost money and
      converted nobody, with the campaigns to add them to as exact / phrase negatives. Brand
      searches are never proposed; pass `brandTerms` if the account name isn't the brand.
+     Searches a negative blocks already are left out (`alreadyBlocked`). `blockedKeywords`
+     lists keywords the user pays to bid on that their own negatives stop: say these first,
+     with the negative to remove and where it sits (campaign or shared list).
    - `ads.google.organic_overlap` (Google + a Search Console site): search terms you pay for
      while ranking for them organically. Only `strong_overlap` (organic top 3) is worth a
      test: pause paid for 2-4 weeks on a holdout and compare paid plus organic conversions,

@@ -23,7 +23,7 @@ it through the Anaella MCP server's tools.
    `output`. Async ones (images, videos, transcripts) return a queued job: pass `wait: true` or poll
    with **job**.
 
-Ids you'll use often: `web.search`, `web.page.read`, `web.handoff.create` / `web.handoff.get` (the user passes a captcha or signs in, you read the page), `web.brand.read`, `gsc.queries.list`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
+Ids you'll use often: `web.search`, `web.page.read`, `web.handoff.create` / `web.handoff.get` (the user passes a captcha or signs in, you read the page), `web.brand.read`, `gsc.queries.list`, `gsc.ai.performance.get`, `gsc.opportunities.list`, `gsc.index.coverage.get`, `bing.queries.list`,
 `analytics.report`, `seo.keywords.ideas`, `seo.serp.get`, `seo.domain.overview`, `seo.backlinks.summary`,
 `seo.ai.mentions`, `seo.site.audit`, `seo.site.certificate` (SSL expiry and trust; watchable), `seo.ai.readiness`, `seo.content.brief`, `seo.page.speed`, `gsc.rankings.list`, `gsc.content.audit`, `ads.meta.insights.get`, `ads.google.query`, `ads.pulse.get`, `ads.budget.review`, `ads.google.wasted_spend`, `ads.competitors.list`, `ads.google.organic_overlap`, `ads.audit.run`, `ads.account.status`, `ads.changes.list`, `ads.conversions.list`, `ads.google.creative.review`, `ads.test.evaluate`, `ads.landing.audit`, `ads.math.calculate`, `reviews.list`,
 `reviews.reply`, `business.post.create`, `calendar.availability.get`, `calendar.event.create`, `booking.bookings.list`, `booking.link.create`, `email.messages.list`,
@@ -118,6 +118,6 @@ Before calling any other write:
 | `rate_limited` (429) | daily quota reached | tell the user; it resets at `resetAt` |
 | `insufficient_balance` (402) | paid tool, no credit | give the user `next.topUp` |
 | `daily_limit_reached` (402) | the user's own daily spending limit is used up | tell them; they can raise it in billing, or it resets at midnight UTC |
-| `post_limit_reached` (402) | the Free tier's monthly post cap is used up | tell them: any top-up removes it (`next.topUp`), or it resets on the 1st (UTC); don't retry or change the post |
+| `post_limit_reached` (402) | the Free tier's monthly post cap is used up | tell them, with the link: adding $10 of credit once removes it (`next.topUp`), or it resets on the 1st (UTC); don't retry or change the post |
 
 Failed calls are never charged.

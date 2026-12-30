@@ -15,6 +15,11 @@
       "category": "productivity",
       "keywords": [
         "delete tweet",
+        "hashtags",
+        "webhook",
+        "rewrite post",
+        "translate post",
+        "resize image",
         "schedule email",
         "anaella link",
         "control my phone",
@@ -162,7 +167,7 @@
         "before after video",
         "image editing"
       ],
-      "version": "0.9.119"
+      "version": "0.9.120"
     }
   ]
 }

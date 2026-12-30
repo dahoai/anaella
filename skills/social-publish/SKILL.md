@@ -51,7 +51,11 @@ Read the `anaella` skill first. Posts are **public**.
    `social.post.create` input instead: the user sees the post on each account and publishes from
    it, and you are told when they do. Don't publish that post again yourself.
 4. **Publish** with `social.post.create`: schedule for the time the
-   user chose; publish immediately only when they asked for it.
+   user chose; publish immediately only when they asked for it. "In my next slot":
+   `social.posting_times.list` with their timezone gives it (`nextFree`).
+   Other languages: `content.translate`. Hashtags: `content.hashtags.suggest`; "is this one
+   banned?" is `content.hashtags.check`, which counts reports, not proof: say so. A picture in the
+   wrong shape: `media.image.resize`; its alt text: `media.image.describe`, saved with `media.update`.
 5. **Changes** to a draft or scheduled post (new text, add an image, another time): edit it in
    place with `social.post.update`; don't delete and recreate it.
    `media` replaces the whole list. Published posts can't be edited. A YouTube video already
@@ -60,6 +64,9 @@ Read the `anaella` skill first. Posts are **public**.
    To take a published post down (a mistake, a wrong link): `social.post.unpublish` deletes it on
    X (every part of a thread), Facebook and Reddit, and it becomes a draft again. Show which accounts
    it is live on and get a yes first: it can't be undone.
+   A post that failed on some accounts: read why (`social.post.get`), fix the cause, then
+   `social.post.retry` sends it again only there. A link or detail to add under a live post:
+   `social.comments.create` (public at once: get a yes).
 6. Report the post ids and scheduled times. Analytics are available later with
    `social.post.analytics` (video views, watch time and saves included; `period: "lifetime"`
    for all time); links to the published posts with `social.post.get`; follower growth per

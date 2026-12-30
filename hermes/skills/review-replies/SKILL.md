@@ -23,6 +23,7 @@ business name.
 5. **Post** only approved replies with `reviews.reply` (`reviewId`, `comment`). A review that
    already has a reply is refused unless `replace: true`; only pass it if the user asked to
    change an existing reply. Limit: 200 replies per location per day.
+   Take a reply back with `reviews.reply.delete` (the review stays), only when the user asks.
 6. Report what was posted and what was skipped.
 
 ## The rest of the profile

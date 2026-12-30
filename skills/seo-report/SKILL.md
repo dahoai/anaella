@@ -9,11 +9,15 @@ Read the `anaella` skill first for the find → explain → do loop.
 
 Two kinds of data, never mixed up:
 - **The site's own numbers** (exact, free): `gsc.sites.list`, `gsc.opportunities.list`
-  (measured quick wins and drops), `gsc.rankings.list` (rank tracking: daily positions of
+  (measured quick wins and drops), `gsc.ai.performance.get` (Google's own AI Overviews, AI
+  Mode and Discover AI clicks, impressions, CTR and share, top pages; no queries or position),
+  `gsc.rankings.list` (rank tracking: daily positions of
   chosen keywords), `gsc.content.audit` (a verdict per page: refresh, push to page one,
   improve snippet, rework or merge, prune, keep), `gsc.topics.list` (queries grouped into
   topics, topical focus), `gsc.index.coverage.get` (which pages Google indexed and why
-  not), `gsc.queries.list` (raw rows; `filters` for one query or page), `gsc.url.inspect`, `gsc.sitemaps.list` (submitted sitemaps, errors, URL counts), `analytics.properties.list`,
+  not), `gsc.queries.list` (raw rows; `filters` for one query or page; `scope: "generativeAi"`
+  for AI rows; `brandedClassification` and `filterLists` for branded or multi-country/device
+  splits), `gsc.url.inspect`, `gsc.sitemaps.list` (submitted sitemaps, errors, URL counts), `analytics.properties.list`,
   `analytics.report`, `analytics.realtime.get` (who is on the site now). Needs Search Console / GA4 connected. Bing (also behind Yahoo,
   DuckDuckGo, Ecosia and ChatGPT search), once Bing Webmaster Tools is connected:
   `bing.sites.list`, `bing.queries.list`, `bing.crawl.issues`, `bing.url.inspect`.
@@ -154,6 +158,11 @@ sites that link to all of them but not to the user, the outreach and digital PR 
 promised or bought link exists and is followed; `seo.domain.whois` shows a source's age.
 
 **Am I visible in ChatGPT / AI answers**:
+With Search Console connected, `gsc.ai.performance.get` first: Google's own clicks,
+impressions, CTR and share in AI Overviews, AI Mode and Discover AI, top pages and countries
+(all zeros = the site is excluded by the "Search generative AI control" Search Console
+setting or had no AI impressions; Google gives no queries or position there). Then, for the
+market and the other assistants:
 First `seo.ai.readiness`: a site that blocks the search and user agents
 (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User)
 can't be read or cited by those assistants; blocking only training bots (GPTBot, ClaudeBot,

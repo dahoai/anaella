@@ -27,7 +27,8 @@ Two kinds of data, never mixed up:
   `seo.domain.tech`, `seo.backlinks.summary`, `seo.backlinks.list` (`view: "gap"`: link-building
   prospects), `seo.brand.presence` (Wikipedia, Wikidata, GitHub, social profiles),
   `seo.ai.answers`, `seo.ai.mentions`. Say the price before a run of several calls; prefer
-  `limit` 20-50.
+  `limit` 20-50. The live Google searches (`seo.serp.get`, `seo.rank.check`) take 1 to 5 minutes:
+  start them together and poll the jobs.
 - The site itself (free): `seo.site.audit` (crawls up to 100 pages: errors, broken links,
   noindex, canonicals, titles, descriptions, H1, thin pages, alt, orphans, sitemap gaps, weak
   internal links and anchors, image sizes and names, social cards, hreflang, mobile viewport,

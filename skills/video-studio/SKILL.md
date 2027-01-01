@@ -103,6 +103,9 @@ resource whose `id` goes straight into `social.post.create`.
   it short.
 - **Voice-over**: `media.audio.speech` (`text`, `language`, `voice`; `words: true` adds when
   each word is said); put it under a video with `media.video.audio.add` (`audioMediaId`).
+  The studio voices (`studio-<name>`, listed by `explain`) sound the most human, in 15 languages:
+  offer them for a final version, 20 a day, no `words`. Check `voiceUsed` in the answer: if the
+  studio was busy, another voice read it, so say so.
 - **Music**: `media.video.audio.add` with `music` (a mood) puts a royalty-free library track
   under a video, quiet and looped (free); `media.music.list` lists the tracks (free).
   `media.music.generate` composes new music from a description: a 30 s clip ($0.06) or a
